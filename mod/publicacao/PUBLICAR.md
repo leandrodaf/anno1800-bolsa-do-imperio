@@ -1,25 +1,36 @@
-# Publicar no mod.io: roteiro (v1.0.0)
+# Publicação no mod.io
 
-Tudo nesta pasta (`mod/publicacao/`). Ordem do formulário do mod.io (Anno 1800 → Add mod):
+## Estado (18/12/2026)
+- Mod criado no mod.io: https://mod.io/g/anno-1800/m/imperial-exchange (id 6601332, jogo 4169), **privado**.
+- Perfil, capa, descrição, tags e galeria (10 imagens) já estão lá.
+- Release v1.0.0 no GitHub com o zip: https://github.com/leandrodaf/anno1800-bolsa-do-imperio/releases/tag/v1.0.0
 
-| Campo | O que usar |
+## Como sai cada versão
+Automático, pelo GitHub Action (ver README da raiz, "Releasing a new version"):
+tag `vX.Y.Z` → build → release do GitHub → envio do zip ao mod.io como arquivo ativo.
+
+## Uma vez só: o token do mod.io
+1. Em https://mod.io/me/access, crie um token OAuth 2 com escopo read+write.
+2. Salve no GitHub (o comando pede o valor sem mostrar):
+
+```bash
+gh secret set MODIO_TOKEN --env mod.io --repo leandrodaf/anno1800-bolsa-do-imperio
+```
+
+3. Para a v1.0.0, que já existe, rode o envio à mão:
+
+```bash
+gh workflow run build.yml -f tag=v1.0.0 --repo leandrodaf/anno1800-bolsa-do-imperio
+```
+
+## Material da página
+| Campo | Arquivo |
 |---|---|
-| Nome | `Imperial Exchange (Bolsa do Império)` |
-| URL (name_id) | `imperial-exchange` |
-| Logo / capa | `capa_modio.png` (1920x1080; o mod.io recorta em 16:9) |
-| Resumo (summary, até 250) | conteúdo de `resumo_modio.txt` (226 caracteres) |
-| Descrição | `pagina_modio.html` (colar no modo código/HTML do editor) ou o texto de `pagina_modio.md` |
-| Tags | ver `tags_modio.txt` (Gameplay; Economy e Buildings se existirem) |
-| Galeria (Media → Images) | `galeria/01_trading_floor.jpg` … `10_headlines.jpg`, nessa ordem |
-| Arquivo | `mod/dist/Imperial_Exchange_v1.0.0.zip` (27 MB, de `python3 mod/tools/empacota.py`, igual ao da release do GitHub) |
-| Versão do arquivo | `1.0.0` |
-| Changelog | `First public release: three-stage exchange, market cycle, nine ventures, Treasury Bonds, six specialists, newspaper and Bulletin.` |
-| Metadata / DLC | nenhum DLC exigido |
-| Visibilidade | Public (ou Hidden para conferir antes) |
-
-## O que só você pode fazer
-- Entrar na conta do mod.io no Chrome (eu não digito senha).
-- Apertar o botão de criar/publicar.
+| Capa | `capa_modio.png` |
+| Resumo | `resumo_modio.txt` |
+| Descrição | `pagina_modio.md` / `pagina_modio.html` (`python3 mod/tools/pagina_html.py`) |
+| Galeria | `galeria/01…10` (`python3 mod/tools/vitrine.py`) |
+| Notas de versão | `notas/<tag>.md` |
 
 ## Depois de publicar
 - Conferir no navegador de mods do jogo se a Bolsa aparece e baixa.

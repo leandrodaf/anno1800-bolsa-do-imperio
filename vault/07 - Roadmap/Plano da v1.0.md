@@ -98,4 +98,12 @@ Equipam no Sindicato e agem nos mesmos prédios do efeito leve da Euforia do set
 | A, B, C, G, H, I | prontos |
 | D | sem mudanças em assets do jogo base além do necessário |
 | E | carregada numa partida nova, sem erros |
-| F | build 1.0.0 validado; zip e publicação aguardam o Leandro e o PR de GUIDs |
+| F | build 1.0.0 validado; release v1.0.0 no GitHub; mod criado no mod.io (privado, galeria pronta); falta o arquivo, que sai pelo Action quando o token do mod.io estiver salvo (D37) |
+
+## Publicação (D37, 18/12/2026)
+- **GitHub:** repositório público `leandrodaf/anno1800-bolsa-do-imperio`, com `CREDITOS.md` e README. Fora do git: builds, DDS, zip, capturas cruas e saves pessoais.
+- **Build automático:** `.github/workflows/build.yml` gera as artes e o mod de um clone limpo, confere com `mod/tools/empacota.py` e monta o zip (reproduzível: mesmo hash local e na nuvem).
+- **Release:** uma tag `v*` cria a release do GitHub com o zip e as notas de `mod/publicacao/notas/<tag>.md`.
+- **mod.io:** o job `modio` envia o zip da release como arquivo ativo (`mod/tools/modio.py`, API REST, mod 6601332, jogo 4169). O token fica no segredo `MODIO_TOKEN` do environment `mod.io`, que só tags `v*` e execuções manuais na `main` leem.
+- **Versão nova:** mudar `VERSAO` em `gera_mod.py`, escrever as notas, commit, `git tag -a vX.Y.Z` e push. O resto é automático.
+
