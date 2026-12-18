@@ -1,6 +1,6 @@
 ---
 tipo: plano
-status: pronta (aguarda a tag)
+status: publicada
 tags: [roadmap, v1.1]
 ---
 
@@ -13,7 +13,7 @@ Escrito em 18/12/2026, depois da publicação da [[Plano da v1.0|v1.0]]. O Leand
 |---|---|
 | A. Efeito leve verificado | Euforia e Pânico conferidos no jogo, no tooltip do prédio e da casa |
 | B. Boatos da Era 1 (D10, D38) | Antes da Bolsa, um boato do cais no jornal aponta um setor; a primeira Euforia segue o último boato com 55% |
-| C. Versão 1.1.0 | Validador sem erros, notas da versão, tag `v1.1.0` (o Action publica, D37) |
+| C. Versão 1.1.0 | Validador sem erros, notas da versão, tag `v1.1.0` (o Action publica, D37). **Publicada em 18/12/2026:** release v1.1.0 e arquivo 8628221 no mod.io |
 
 ## Efeito leve (D11): verificado em 18/12/2026
 Partida nova no modo criativo ("Sonda Bolsa 8"), versão rápida. No modo criativo os prédios produzem sem mão de obra, o que resolveu o "Sem produção" da ilha de teste da v1.0.
