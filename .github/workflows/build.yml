@@ -101,6 +101,8 @@ jobs:
   # Roda depois da release em cada tag v*, ou à mão (Run workflow com o campo tag) para uma release que já existe.
   # Precisa do segredo MODIO_TOKEN do environment mod.io (token OAuth 2 de escrita do dono do mod, criado em
   # https://mod.io/me/access). Sem o segredo, avisa e não falha. Se a versão já estiver no mod.io, não envia de novo.
+  # Também atualiza a descrição e o resumo da página com mod/publicacao/pagina_modio.html e resumo_modio.txt
+  # (os da tag; no disparo manual, os do main), mesmo quando o arquivo já estava lá.
   modio:
     needs: release
     if: >-
@@ -129,4 +131,5 @@ jobs:
             echo "::warning::Sem o segredo MODIO_TOKEN: o zip não foi enviado ao mod.io."
             exit 0
           fi
-          python3 mod/tools/modio.py dist/*.zip --versao "${TAG#v}" --changelog notas.md
+          python3 mod/tools/modio.py dist/*.zip --versao "${TAG#v}" --changelog notas.md \
+            --descricao mod/publicacao/pagina_modio.html --resumo mod/publicacao/resumo_modio.txt
