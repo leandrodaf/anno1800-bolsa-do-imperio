@@ -1,0 +1,83 @@
+<Asset>
+                          <Template>PowerplantBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>@GUID@</GUID>
+                              <Name>@NOME@</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_electric_works_oil.png</IconFilename>
+                              <InfoDescription>10946</InfoDescription>
+                            </Standard>
+                            <Building>
+                              <BuildingCategoryName>11169</BuildingCategoryName>
+                              <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                              <AssociatedRegions>Moderate</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/public/electricity_01/electricity_01.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              <Skins>
+                                <DefaultSkinName>100780</DefaultSkinName>
+                                <DefaultSkinDescription>23853</DefaultSkinDescription>
+                                <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                              </Skins>
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>Resident_tier04_atWork</ParticipantMessageArcheType>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+                            <SoundEmitter>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                              <BuildingRepaired>
+                                <Item>
+                                  <Sound>203866</Sound>
+                                </Item>
+                              </BuildingRepaired>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <LogisticNode />
+                            <AmbientMoodProvider />
+                            <Maintenance />
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>3500</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <Pausable />
+                            <IncidentInfectable />
+                            <Powerplant>
+                              <IndustrializationDistance>35</IndustrializationDistance>
+                            </Powerplant>
+                            <FactoryBase>
+                              <CycleTime>5</CycleTime>
+                              <ProductivityTimeMultiplier>30</ProductivityTimeMultiplier>
+                              <ProductivityPoints>1</ProductivityPoints>
+                              <WarehouseTransporterAsset>120025</WarehouseTransporterAsset>
+                            </FactoryBase>
+                            <Culture />
+                            <PublicService />
+                          </Values>
+                        </Asset>

@@ -1,0 +1,10 @@
+#!/bin/sh
+# idrag IX1 IY1 IX2 IY2 -> arrasta com o botão esquerdo (coordenadas da imagem a 60%)
+W=$(wmctrl -l | awk '$4=="Anno" && $5=="1800"{print $1; exit}')
+GW=$(wmctrl -l -G | awk -v w="$W" '$1==w{print $5}'); LW=${SONDA_W:-1720}; OFF=${SONDA_OFF:-$(( (GW-LW)/2 ))}
+xdotool windowactivate --sync $(printf '%d' "$W"); sleep 0.3
+[ "$(xdotool getactivewindow getwindowname)" = "Anno 1800" ] || { echo "janela ativa nao e o Anno"; exit 1; }
+X1=$(( $1*10/6+OFF )); Y1=$(( $2*10/6 )); X2=$(( $3*10/6+OFF )); Y2=$(( $4*10/6 ))
+xdotool mousemove $X1 $Y1; sleep 0.4; xdotool mousedown 1; sleep 0.3
+i=1; while [ $i -le 10 ]; do xdotool mousemove $(( X1+(X2-X1)*i/10 )) $(( Y1+(Y2-Y1)*i/10 )); sleep 0.08; i=$((i+1)); done
+sleep 0.4; xdotool mouseup 1; sleep 1

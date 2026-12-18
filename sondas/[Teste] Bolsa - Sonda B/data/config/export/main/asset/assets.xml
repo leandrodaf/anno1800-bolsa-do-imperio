@@ -1,0 +1,479 @@
+<ModOps>
+  <!-- Sonda B: gerado por sondas/tools/gera_sondas_bc.py. Não editar à mão. -->
+  <ModOp Type="addNextSibling" GUID="1010017">
+    <Asset>
+      <Template>Product</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001001</GUID>
+          <Name>Sonda B - tiques que faltam para a fase acabar</Name>
+        </Standard>
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <Product>
+          <StorageLevel>Meta</StorageLevel>
+          <CanBeNegative>0</CanBeNegative>
+          <HideInUI>1</HideInUI>
+        </Product>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Product</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001002</GUID>
+          <Name>Sonda B - contador grande (teto)</Name>
+        </Standard>
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <Product>
+          <StorageLevel>Meta</StorageLevel>
+          <CanBeNegative>0</CanBeNegative>
+          <HideInUI>1</HideInUI>
+        </Product>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Product</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001003</GUID>
+          <Name>Sonda B - tiques desde o inicio</Name>
+        </Standard>
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <Product>
+          <StorageLevel>Meta</StorageLevel>
+          <CanBeNegative>0</CanBeNegative>
+          <HideInUI>1</HideInUI>
+        </Product>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Product</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001004</GUID>
+          <Name>Sonda B - trocas de fase</Name>
+        </Standard>
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <Product>
+          <StorageLevel>Meta</StorageLevel>
+          <CanBeNegative>0</CanBeNegative>
+          <HideInUI>1</HideInUI>
+        </Product>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Product</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001006</GUID>
+          <Name>Sonda B - ciclo 2: tiques que faltam</Name>
+        </Standard>
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <Product>
+          <StorageLevel>Meta</StorageLevel>
+          <CanBeNegative>0</CanBeNegative>
+          <HideInUI>1</HideInUI>
+        </Product>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Product</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001007</GUID>
+          <Name>Sonda B - ciclo 2: trocas de fase</Name>
+        </Standard>
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <Product>
+          <StorageLevel>Meta</StorageLevel>
+          <CanBeNegative>0</CanBeNegative>
+          <HideInUI>1</HideInUI>
+        </Product>
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="addNextSibling" GUID="17003">
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001011</GUID>
+          <Name>Sonda B - fase 1</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001012</GUID>
+          <Name>Sonda B - fase 2</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001013</GUID>
+          <Name>Sonda B - fase 3</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001014</GUID>
+          <Name>Sonda B - ciclo 2: fase 1</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001015</GUID>
+          <Name>Sonda B - ciclo 2: fase 2</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001016</GUID>
+          <Name>Sonda B - ciclo 2: fase 3</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001021</GUID>
+          <Name>Sonda B - gatilho viu contador >= 50.000</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001022</GUID>
+          <Name>Sonda B - gatilho viu contador >= 110.000</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001023</GUID>
+          <Name>Sonda B - gatilho viu contador >= 1.000.000</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001024</GUID>
+          <Name>Sonda B - temporizador de 8 minutos disparou</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="addNextSibling" GUID="130248">
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001060</GUID>
+          <Name>Sonda B - ciclo 2: inicio</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>20000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001006</Resource><ResourceAmount>3</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001014</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001061</TriggerAsset></ActionRegisterTrigger></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001067</GUID>
+          <Name>Sonda B - ciclo 2: tique de 10 s</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>10000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001006</Resource><ResourceAmount>-1</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions><ResetTrigger><Template>AutoCreateTrigger</Template><Values><Trigger><TriggerCondition><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><Condition /><ConditionAlwaysTrue /></Values></TriggerCondition></Trigger></Values></ResetTrigger></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001061</GUID>
+          <Name>Sonda B - ciclo 2: arma o fim da fase 1</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>12000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001064</TriggerAsset></ActionRegisterTrigger></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>0</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001064</GUID>
+          <Name>Sonda B - ciclo 2: fim da fase 1</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionPlayerCounter</Template><Values><Condition /><ConditionPlayerCounter><PlayerCounter>GoodsInStock</PlayerCounter><Context>2001001006</Context><ComparisonOp>AtMost</ComparisonOp><CounterAmount>0</CounterAmount></ConditionPlayerCounter></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001006</Resource><ResourceAmount>3</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001006</Resource><ResourceAmount>6</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001007</Resource><ResourceAmount>1</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionLockAsset</Template><Values><Action /><ActionLockAsset><LockAssets><Item><Asset>2001001014</Asset></Item></LockAssets></ActionLockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001015</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001062</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001016</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001063</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>0</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001062</GUID>
+          <Name>Sonda B - ciclo 2: arma o fim da fase 2</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>12000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001065</TriggerAsset></ActionRegisterTrigger></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>0</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001065</GUID>
+          <Name>Sonda B - ciclo 2: fim da fase 2</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionPlayerCounter</Template><Values><Condition /><ConditionPlayerCounter><PlayerCounter>GoodsInStock</PlayerCounter><Context>2001001006</Context><ComparisonOp>AtMost</ComparisonOp><CounterAmount>0</CounterAmount></ConditionPlayerCounter></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001006</Resource><ResourceAmount>3</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001006</Resource><ResourceAmount>6</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001007</Resource><ResourceAmount>1</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionLockAsset</Template><Values><Action /><ActionLockAsset><LockAssets><Item><Asset>2001001015</Asset></Item></LockAssets></ActionLockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001014</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001061</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001016</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001063</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>0</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001063</GUID>
+          <Name>Sonda B - ciclo 2: arma o fim da fase 3</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>12000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001066</TriggerAsset></ActionRegisterTrigger></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>0</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001066</GUID>
+          <Name>Sonda B - ciclo 2: fim da fase 3</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionPlayerCounter</Template><Values><Condition /><ConditionPlayerCounter><PlayerCounter>GoodsInStock</PlayerCounter><Context>2001001006</Context><ComparisonOp>AtMost</ComparisonOp><CounterAmount>0</CounterAmount></ConditionPlayerCounter></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001006</Resource><ResourceAmount>3</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001006</Resource><ResourceAmount>6</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001007</Resource><ResourceAmount>1</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionLockAsset</Template><Values><Action /><ActionLockAsset><LockAssets><Item><Asset>2001001016</Asset></Item></LockAssets></ActionLockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001014</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001061</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001015</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001062</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>0</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001040</GUID>
+          <Name>Sonda B - inicio: fase 1 por 3 tiques</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>20000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001001</Resource><ResourceAmount>3</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001011</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001042</TriggerAsset></ActionRegisterTrigger></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001041</GUID>
+          <Name>Sonda B - tique de 10 s</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>10000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001003</Resource><ResourceAmount>1</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001001</Resource><ResourceAmount>-1</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions><ResetTrigger><Template>AutoCreateTrigger</Template><Values><Trigger><TriggerCondition><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><Condition /><ConditionAlwaysTrue /></Values></TriggerCondition></Trigger></Values></ResetTrigger></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001042</GUID>
+          <Name>Sonda B - fim da fase 1</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionPlayerCounter</Template><Values><Condition /><ConditionPlayerCounter><PlayerCounter>GoodsInStock</PlayerCounter><Context>2001001001</Context><ComparisonOp>AtMost</ComparisonOp><CounterAmount>0</CounterAmount></ConditionPlayerCounter></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001001</Resource><ResourceAmount>3</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001001</Resource><ResourceAmount>6</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001004</Resource><ResourceAmount>1</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionLockAsset</Template><Values><Action /><ActionLockAsset><LockAssets><Item><Asset>2001001011</Asset></Item></LockAssets></ActionLockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001012</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001043</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001013</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001044</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>0</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001043</GUID>
+          <Name>Sonda B - fim da fase 2</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionPlayerCounter</Template><Values><Condition /><ConditionPlayerCounter><PlayerCounter>GoodsInStock</PlayerCounter><Context>2001001001</Context><ComparisonOp>AtMost</ComparisonOp><CounterAmount>0</CounterAmount></ConditionPlayerCounter></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001001</Resource><ResourceAmount>3</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001001</Resource><ResourceAmount>6</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001004</Resource><ResourceAmount>1</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionLockAsset</Template><Values><Action /><ActionLockAsset><LockAssets><Item><Asset>2001001012</Asset></Item></LockAssets></ActionLockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001011</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001042</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001013</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001044</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>0</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001044</GUID>
+          <Name>Sonda B - fim da fase 3</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionPlayerCounter</Template><Values><Condition /><ConditionPlayerCounter><PlayerCounter>GoodsInStock</PlayerCounter><Context>2001001001</Context><ComparisonOp>AtMost</ComparisonOp><CounterAmount>0</CounterAmount></ConditionPlayerCounter></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001001</Resource><ResourceAmount>3</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001001</Resource><ResourceAmount>6</ResourceAmount></ActionAddResource></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001004</Resource><ResourceAmount>1</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionLockAsset</Template><Values><Action /><ActionLockAsset><LockAssets><Item><Asset>2001001013</Asset></Item></LockAssets></ActionLockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionExecuteActionByChance</Template><Values><Action /><ActionExecuteActionByChance><ChanceValue><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><VariableValue><FloatValue>50</FloatValue></VariableValue></Values></ChanceValue><ActionListChanceSuccess><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001011</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001042</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceSuccess><ActionListChanceFailure><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><ActionList><Actions><Item><Action><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001012</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></Action></Item><Item><Action><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001001043</TriggerAsset></ActionRegisterTrigger></Values></Action></Item></Actions></ActionList></Values></ActionListChanceFailure></ActionExecuteActionByChance></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>0</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001045</GUID>
+          <Name>Sonda B - 30 s: contador grande +60.000</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>30000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001002</Resource><ResourceAmount>60000</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001046</GUID>
+          <Name>Sonda B - 60 s: contador grande +60.000</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>60000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001002</Resource><ResourceAmount>60000</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001047</GUID>
+          <Name>Sonda B - 90 s: contador grande +900.000</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>90000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>2001001002</Resource><ResourceAmount>900000</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001048</GUID>
+          <Name>Sonda B - contador >= 50.000: +3.000</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionPlayerCounter</Template><Values><Condition /><ConditionPlayerCounter><PlayerCounter>GoodsInStock</PlayerCounter><Context>2001001002</Context><ComparisonOp>AtLeast</ComparisonOp><CounterAmount>50000</CounterAmount></ConditionPlayerCounter></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001021</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>3000</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001049</GUID>
+          <Name>Sonda B - contador >= 110.000: +5.000</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionPlayerCounter</Template><Values><Condition /><ConditionPlayerCounter><PlayerCounter>GoodsInStock</PlayerCounter><Context>2001001002</Context><ComparisonOp>AtLeast</ComparisonOp><CounterAmount>110000</CounterAmount></ConditionPlayerCounter></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001022</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>5000</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001050</GUID>
+          <Name>Sonda B - contador >= 1.000.000: +2.000</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionPlayerCounter</Template><Values><Condition /><ConditionPlayerCounter><PlayerCounter>GoodsInStock</PlayerCounter><Context>2001001002</Context><ComparisonOp>AtLeast</ComparisonOp><CounterAmount>1000000</CounterAmount></ConditionPlayerCounter></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001023</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>2000</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001001051</GUID>
+          <Name>Sonda B - temporizador de 8 minutos</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>480000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001001024</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>2900</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+  </ModOp>
+</ModOps>

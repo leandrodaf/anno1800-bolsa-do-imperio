@@ -1,0 +1,168 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2001002001</GUID>
+      <Text>Sonda C | falta [Economy MetaStorage StorageAmount(2001001001)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002010</GUID>
+      <Text>Sonda C: categoria | falta [Economy MetaStorage StorageAmount(2001001001)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002011</GUID>
+      <Text>Sonda C: oferta | tiques [Economy MetaStorage StorageAmount(2001001003)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002021</GUID>
+      <Text>curta (0 ou 1)</Text>
+    </Text>
+    <Text>
+      <GUID>2001002022</GUID>
+      <Text>media (2 ou 3)</Text>
+    </Text>
+    <Text>
+      <GUID>2001002023</GUID>
+      <Text>longa (4 ou mais)</Text>
+    </Text>
+    <Text>
+      <GUID>2001002101</GUID>
+      <Text>Descricao da categoria: falta [Economy MetaStorage StorageAmount(2001001001)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002102</GUID>
+      <Text>Retorno | falta [Economy MetaStorage StorageAmount(2001001001)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002103</GUID>
+      <Text>Descricao da oferta: tiques [Economy MetaStorage StorageAmount(2001001003)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002104</GUID>
+      <Text>Escolha | tiques [Economy MetaStorage StorageAmount(2001001003)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002105</GUID>
+      <Text>Em andamento | tiques [Economy MetaStorage StorageAmount(2001001003)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002106</GUID>
+      <Text>Fechou | tiques [Economy MetaStorage StorageAmount(2001001003)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002107</GUID>
+      <Text>C</Text>
+    </Text>
+    <Text>
+      <GUID>2001002111</GUID>
+      <Text>Abrir | tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002112</GUID>
+      <Text>Fluff | tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002120</GUID>
+      <Text>SONDA C: EDICAO SILENCIOSA</Text>
+    </Text>
+    <Text>
+      <GUID>2001002121</GUID>
+      <Text>Saiu sem abrir a tela? tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002122</GUID>
+      <Text>SONDA C: EDICAO DE CONTROLE</Text>
+    </Text>
+    <Text>
+      <GUID>2001002123</GUID>
+      <Text>Esta abre a tela. tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002124</GUID>
+      <Text>SONDA C: EDICAO SEM OPCOES</Text>
+    </Text>
+    <Text>
+      <GUID>2001002125</GUID>
+      <Text>Sem OpenNewspaperUI e sem tipo. tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002126</GUID>
+      <Text>SONDA C: ARTIGO NA EDICAO NORMAL</Text>
+    </Text>
+    <Text>
+      <GUID>2001002127</GUID>
+      <Text>Forcado sem opcoes aos 50 s. tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002128</GUID>
+      <Text>SONDA C: ARTIGO DA FILA</Text>
+    </Text>
+    <Text>
+      <GUID>2001002129</GUID>
+      <Text>Posto na fila aos 400 s. tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002130</GUID>
+      <Text>Sonda C: aviso</Text>
+    </Text>
+    <Text>
+      <GUID>2001002131</GUID>
+      <Text>Aviso lateral | tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002132</GUID>
+      <Text>SONDA C: ARTIGO REGISTRADO</Text>
+    </Text>
+    <Text>
+      <GUID>2001002133</GUID>
+      <Text>Registrado por gatilho. tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002134</GUID>
+      <Text>SONDA C: ARTIGO NORMAL NA FILA</Text>
+    </Text>
+    <Text>
+      <GUID>2001002135</GUID>
+      <Text>Posto na fila. tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002136</GUID>
+      <Text>SONDA C: ARTIGO DA FASE 2</Text>
+    </Text>
+    <Text>
+      <GUID>2001002137</GUID>
+      <Text>Vale com a marca da fase 2. tiques [Economy MetaStorage StorageAmount(2001001003)] | falta [Economy MetaStorage StorageAmount(2001001001)] | trocas [Economy MetaStorage StorageAmount(2001001004)] | F1 [Unlock IsUnlocked(2001001011)] F2 [Unlock IsUnlocked(2001001012)] F3 [Unlock IsUnlocked(2001001013)] | grande [Economy MetaStorage StorageAmount(2001001002)] | 50k [Unlock IsUnlocked(2001001021)] 110k [Unlock IsUnlocked(2001001022)] 1M [Unlock IsUnlocked(2001001023)] | t480 [Unlock IsUnlocked(2001001024)]</Text>
+    </Text>
+    <Text>
+      <GUID>2001002141</GUID>
+      <Text>SONDA C: CICLO 2 NA FASE 1</Text>
+    </Text>
+    <Text>
+      <GUID>2001002142</GUID>
+      <Text>SONDA C: CICLO 2 NA FASE 2</Text>
+    </Text>
+    <Text>
+      <GUID>2001002143</GUID>
+      <Text>SONDA C: CICLO 2 NA FASE 3</Text>
+    </Text>
+    <Text>
+      <GUID>2001002145</GUID>
+      <Text>Texto fixo. O rastreador de marca publicou a entrada na fase 1.</Text>
+    </Text>
+    <Text>
+      <GUID>2001002146</GUID>
+      <Text>Texto fixo. O rastreador de marca publicou a entrada na fase 2.</Text>
+    </Text>
+    <Text>
+      <GUID>2001002147</GUID>
+      <Text>Texto fixo. O rastreador de marca publicou a entrada na fase 3.</Text>
+    </Text>
+    <Text>
+      <GUID>2001002148</GUID>
+      <Text>SONDA C: PREDIO S4 CONSTRUIDO</Text>
+    </Text>
+    <Text>
+      <GUID>2001002149</GUID>
+      <Text>Texto fixo. O rastreador de obra publicou a construcao.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

@@ -1,0 +1,1844 @@
+<ModOps>
+  <!-- Sonda A: gerado por sondas/tools/gera_sonda_a.py. Não editar à mão. -->
+
+  <!-- Prédios de teste (molde: Tribunal da campanha, jogo base) -->
+  <ModOp Type="addNextSibling" GUID="1010492">
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000001</GUID>
+          <Name>Sonda X1 - obra</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item><Item><Ingredient>1010196</Ingredient><Amount>2</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_01.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_01.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>Monument</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase><FactoryInputs><Item><Product>1010196</Product><Amount>1</Amount><StorageAmount>10</StorageAmount></Item></FactoryInputs><CycleTime>10</CycleTime></FactoryBase>
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          <UpgradeTarget>2001000002</UpgradeTarget><MicrophaseCount>2</MicrophaseCount>
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000001</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><Maintenances><Item><Product>1010052</Product><Amount>5</Amount><ShutdownThreshold>0.4</ShutdownThreshold></Item></Maintenances><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000002</GUID>
+          <Name>Sonda X2 - segunda fase de obra</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs /></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>Monument</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase><FactoryInputs><Item><Product>1010196</Product><Amount>1</Amount><StorageAmount>10</StorageAmount></Item></FactoryInputs><CycleTime>10</CycleTime></FactoryBase>
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          <UpgradeTarget>2001000003</UpgradeTarget><MicrophaseCount>2</MicrophaseCount>
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000002</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><Maintenances><Item><Product>1010052</Product><Amount>5</Amount><ShutdownThreshold>0.4</ShutdownThreshold></Item></Maintenances><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000003</GUID>
+          <Name>Sonda X3 - final que chega por fases</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs /></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000010</EventCategory></Item><Item><EventCategory>2001000015</EventCategory></Item><Item><EventCategory>2001000025</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000003</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000005</GUID>
+          <Name>Sonda Y1 - obra com ofertas declaradas</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item><Item><Ingredient>1010196</Ingredient><Amount>2</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_01.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_01.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>Monument</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase><FactoryInputs><Item><Product>1010196</Product><Amount>1</Amount><StorageAmount>10</StorageAmount></Item></FactoryInputs><CycleTime>10</CycleTime></FactoryBase>
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          <UpgradeTarget>2001000006</UpgradeTarget><MicrophaseCount>2</MicrophaseCount>
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000010</EventCategory></Item><Item><EventCategory>2001000015</EventCategory></Item><Item><EventCategory>2001000025</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000005</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><Maintenances><Item><Product>1010052</Product><Amount>5</Amount><ShutdownThreshold>0.4</ShutdownThreshold></Item></Maintenances><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000006</GUID>
+          <Name>Sonda Y2 - final (travado ate a marca)</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs /></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked />
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000010</EventCategory></Item><Item><EventCategory>2001000015</EventCategory></Item><Item><EventCategory>2001000025</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000006</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000008</GUID>
+          <Name>Sonda S4 - final direto do menu</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000010</EventCategory></Item><Item><EventCategory>2001000015</EventCategory></Item><Item><EventCategory>2001000025</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000008</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentColony</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000060</GUID>
+          <Name>Sonda S5 - final direto, molde MonumentColony</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000010</EventCategory></Item><Item><EventCategory>2001000015</EventCategory></Item><Item><EventCategory>2001000025</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000060</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000061</GUID>
+          <Name>Sonda S6 - final direto com ajustes</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController><DefaultFeedbackSequence>Work</DefaultFeedbackSequence></FeedbackController>
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000010</EventCategory></Item><Item><EventCategory>2001000015</EventCategory></Item><Item><EventCategory>2001000025</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000061</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture><CultureSpawnGroup>1</CultureSpawnGroup></Culture>
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable><MandatoryIndustrialization>0</MandatoryIndustrialization><BoostedByIndustrialization>0</BoostedByIndustrialization></Industrializable>
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000062</GUID>
+          <Name>Sonda S7 - final direto, eletricidade obrigatoria</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000010</EventCategory></Item><Item><EventCategory>2001000015</EventCategory></Item><Item><EventCategory>2001000025</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000062</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable><MandatoryIndustrialization>1</MandatoryIndustrialization></Industrializable>
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+                          <Template>PowerplantBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001000065</GUID>
+                              <Name>Sonda U1 - usina de teste</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_electric_works_oil.png</IconFilename>
+                              <InfoDescription>10946</InfoDescription>
+                            </Standard>
+                            <Building>
+                              <BuildingCategoryName>11169</BuildingCategoryName>
+                              <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                              <AssociatedRegions>Moderate</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/public/electricity_01/electricity_01.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              <Skins>
+                                <DefaultSkinName>100780</DefaultSkinName>
+                                <DefaultSkinDescription>23853</DefaultSkinDescription>
+                                <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                              </Skins>
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>Resident_tier04_atWork</ParticipantMessageArcheType>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+                            <SoundEmitter>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                              <BuildingRepaired>
+                                <Item>
+                                  <Sound>203866</Sound>
+                                </Item>
+                              </BuildingRepaired>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <LogisticNode />
+                            <AmbientMoodProvider />
+                            <Maintenance />
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>3500</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <Pausable />
+                            <IncidentInfectable />
+                            <Powerplant>
+                              <IndustrializationDistance>35</IndustrializationDistance>
+                            </Powerplant>
+                            <FactoryBase>
+                              <CycleTime>5</CycleTime>
+                              <ProductivityTimeMultiplier>30</ProductivityTimeMultiplier>
+                              <ProductivityPoints>1</ProductivityPoints>
+                              <WarehouseTransporterAsset>120025</WarehouseTransporterAsset>
+                            </FactoryBase>
+                            <Culture />
+                            <PublicService />
+                          </Values>
+                        </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000070</GUID>
+          <Name>Sonda P1a - pronta com ofertas, alvo livre</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          <UpgradeTarget>2001000075</UpgradeTarget>
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000026</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000070</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000071</GUID>
+          <Name>Sonda P1b - igual, com a tela de obra</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>Monument</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          <UpgradeTarget>2001000075</UpgradeTarget>
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000026</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000071</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000072</GUID>
+          <Name>Sonda P1c - pronta com ofertas, alvo travado</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          <UpgradeTarget>2001000076</UpgradeTarget>
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000026</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000072</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000073</GUID>
+          <Name>Sonda P1d - com obra, tela de ofertas</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_02.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase><FactoryInputs><Item><Product>1010196</Product><Amount>1</Amount><StorageAmount>10</StorageAmount></Item></FactoryInputs><CycleTime>10</CycleTime></FactoryBase>
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          <UpgradeTarget>2001000075</UpgradeTarget><MicrophaseCount>2</MicrophaseCount>
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000026</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000073</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><Maintenances><Item><Product>1010052</Product><Amount>5</Amount><ShutdownThreshold>0.4</ShutdownThreshold></Item></Maintenances><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000075</GUID>
+          <Name>Sonda P2 - fase seguinte</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs /></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000027</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000075</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000076</GUID>
+          <Name>Sonda P2T - fase seguinte (travada ate 10 min)</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs /></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked />
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001000027</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001000111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001000112</MonumentFluff>
+          <MonumentHeadline>2001000076</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+  </ModOp>
+
+  <!-- Categoria, ofertas e prêmios -->
+  <ModOp Type="addNextSibling" GUID="17003">
+    <Asset>
+      <Template>MonumentEventCategory</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000010</GUID>
+          <Name>Sonda: Ferrovias</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEventCategory>
+          <Events><Item><Event>2001000011</Event></Item><Item><Event>2001000012</Event></Item><Item><Event>2001000013</Event></Item><Item><Event>2001000014</Event></Item></Events>
+          <PotentialCategoryReward>2001000102</PotentialCategoryReward>
+          <CategoryDescriptionFluff>2001000101</CategoryDescriptionFluff>
+          <CategoryBackground>data/ui/2kimages/main/assets/monument_event/bg_monument_event_architecture.png</CategoryBackground>
+          <SizeSelectionBackground>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</SizeSelectionBackground>
+        </MonumentEventCategory>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEventCategory</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000015</GUID>
+          <Name>Sonda: campo a campo</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEventCategory>
+          <Events><Item><Event>2001000016</Event></Item><Item><Event>2001000017</Event></Item><Item><Event>2001000018</Event></Item></Events>
+          <PotentialCategoryReward>2001000102</PotentialCategoryReward>
+          <CategoryDescriptionFluff>2001000101</CategoryDescriptionFluff>
+          <CategoryBackground>data/ui/2kimages/main/assets/monument_event/bg_monument_event_architecture.png</CategoryBackground>
+          <SizeSelectionBackground>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</SizeSelectionBackground>
+        </MonumentEventCategory>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEventCategory</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000025</GUID>
+          <Name>Sonda: travas</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEventCategory>
+          <Events><Item><Event>2001000019</Event></Item><Item><Event>2001000023</Event></Item><Item><Event>2001000024</Event></Item></Events>
+          <PotentialCategoryReward>2001000102</PotentialCategoryReward>
+          <CategoryDescriptionFluff>2001000101</CategoryDescriptionFluff>
+          <CategoryBackground>data/ui/2kimages/main/assets/monument_event/bg_monument_event_architecture.png</CategoryBackground>
+          <SizeSelectionBackground>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</SizeSelectionBackground>
+        </MonumentEventCategory>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEventCategory</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000026</GUID>
+          <Name>Sonda: era 1 (uma oferta)</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEventCategory>
+          <Events><Item><Event>2001000028</Event></Item></Events>
+          <PotentialCategoryReward>2001000102</PotentialCategoryReward>
+          <CategoryDescriptionFluff>2001000101</CategoryDescriptionFluff>
+          <CategoryBackground>data/ui/2kimages/main/assets/monument_event/bg_monument_event_architecture.png</CategoryBackground>
+          <SizeSelectionBackground>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</SizeSelectionBackground>
+        </MonumentEventCategory>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEventCategory</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000027</GUID>
+          <Name>Sonda: era 2 (duas ofertas)</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEventCategory>
+          <Events><Item><Event>2001000028</Event></Item><Item><Event>2001000031</Event></Item></Events>
+          <PotentialCategoryReward>2001000102</PotentialCategoryReward>
+          <CategoryDescriptionFluff>2001000101</CategoryDescriptionFluff>
+          <CategoryBackground>data/ui/2kimages/main/assets/monument_event/bg_monument_event_architecture.png</CategoryBackground>
+          <SizeSelectionBackground>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</SizeSelectionBackground>
+        </MonumentEventCategory>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>RewardPool</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000022</GUID>
+          <Name>Sonda - pool de madeira</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/monument_products/monument_ordinary_food.png</IconFilename>
+        </Standard>
+        <RewardPool><ItemsPool><Item><ItemLink>1010196</ItemLink></Item></ItemsPool></RewardPool>
+        <Locked />
+        <Text />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEventReward</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000020</GUID>
+          <Name>Retorno de 6.000 moedas</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/monument_event_rewards/icon_reward_1.png</IconFilename>
+        </Standard>
+        <Text />
+        <Reward>
+          <RewardAssets><Item><Reward>1010017</Reward><Amount>6000</Amount></Item></RewardAssets>
+        </Reward>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEventReward</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000021</GUID>
+          <Name>Retorno de 9.000 moedas</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/monument_event_rewards/icon_reward_1.png</IconFilename>
+        </Standard>
+        <Text />
+        <Reward>
+          <RewardAssets><Item><Reward>1010017</Reward><Amount>9000</Amount></Item></RewardAssets>
+        </Reward>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000011</GUID>
+          <Name>Oferta A - madeira direta</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforce>1010052</NeededWorkforce><NeededWorkforceAmount>10</NeededWorkforceAmount><MaxUsableWorkforceAmount>20</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          <PreparationGoods><Item><MinAmount>10</MinAmount><MaxAmount>10</MaxAmount><GoodsOrPool>1010196</GoodsOrPool></Item></PreparationGoods>
+          <ShortSizeName>2001000107</ShortSizeName>
+          <RewardThresholds><Item><Reward>17015</Reward></Item><Item><Reward>17700</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>17703</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>17704</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>17705</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>2000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000012</GUID>
+          <Name>Oferta B - sem mao de obra</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>120000</EventDuration>
+          <NeededWorkforceAmount>0</NeededWorkforceAmount><MaxUsableWorkforceAmount>0</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000108</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>5000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000013</GUID>
+          <Name>Oferta C - madeira por pool</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforce>1010052</NeededWorkforce><NeededWorkforceAmount>10</NeededWorkforceAmount><MaxUsableWorkforceAmount>20</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          <PreparationGoods><Item><MinAmount>10</MinAmount><MaxAmount>10</MaxAmount><GoodsOrPool>2001000022</GoodsOrPool></Item></PreparationGoods>
+          <ShortSizeName>2001000109</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000014</GUID>
+          <Name>Oferta D - quarta da lista</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforce>1010052</NeededWorkforce><NeededWorkforceAmount>10</NeededWorkforceAmount><MaxUsableWorkforceAmount>20</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000110</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000016</GUID>
+          <Name>Oferta S - so o som</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforce>1010052</NeededWorkforce><NeededWorkforceAmount>10</NeededWorkforceAmount><MaxUsableWorkforceAmount>20</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000113</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000017</GUID>
+          <Name>Oferta V - so a variacao</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforce>1010052</NeededWorkforce><NeededWorkforceAmount>10</NeededWorkforceAmount><MaxUsableWorkforceAmount>20</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000114</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000018</GUID>
+          <Name>Oferta R - so requisito e fundo</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforce>1010052</NeededWorkforce><NeededWorkforceAmount>10</NeededWorkforceAmount><MaxUsableWorkforceAmount>20</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000115</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000019</GUID>
+          <Name>Oferta T1 - sempre travada</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked><DefaultLockedState>1</DefaultLockedState></Locked>
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforce>1010052</NeededWorkforce><NeededWorkforceAmount>10</NeededWorkforceAmount><MaxUsableWorkforceAmount>20</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000116</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000023</GUID>
+          <Name>Oferta T2 - destrava com 1 minuto</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked><DefaultLockedState>1</DefaultLockedState></Locked>
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforce>1010052</NeededWorkforce><NeededWorkforceAmount>10</NeededWorkforceAmount><MaxUsableWorkforceAmount>20</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000117</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000024</GUID>
+          <Name>Oferta T3 - normal</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforce>1010052</NeededWorkforce><NeededWorkforceAmount>10</NeededWorkforceAmount><MaxUsableWorkforceAmount>20</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000118</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000028</GUID>
+          <Name>Oferta P - pequena</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>120000</EventDuration>
+          <NeededWorkforceAmount>0</NeededWorkforceAmount><MaxUsableWorkforceAmount>0</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000119</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000029</GUID>
+          <Name>Oferta P2 - pequena</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforceAmount>0</NeededWorkforceAmount><MaxUsableWorkforceAmount>0</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000120</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000031</GUID>
+          <Name>Oferta M2 - media</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforceAmount>0</NeededWorkforceAmount><MaxUsableWorkforceAmount>0</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001000103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001000104</SelectionText>
+          <RunningText>2001000105</RunningText>
+          <RewardText>2001000106</RewardText>
+          <PotentialEventReward>2001000102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001000121</ShortSizeName>
+          <RewardThresholds><Item><Reward>2001000020</Reward></Item><Item><Reward>2001000020</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>2001000021</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations><RequirementText><Item><Requirement>14711</Requirement></Item></RequirementText><BackgroundReward>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundReward>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>2000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>UnlockableAsset</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000030</GUID>
+          <Name>Sonda A - marca de fase</Name>
+        </Standard>
+        <Locked />
+      </Values>
+    </Asset>
+  </ModOp>
+
+  <!-- Gatilhos: todos com UsedBySecondParties = 0, para não rodarem para os rivais de IA -->
+  <ModOp Type="addNextSibling" GUID="130248">
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000040</GUID>
+          <Name>Sonda A G0 - com 1 min: +7.000 e liga a marca</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>60000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>7000</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001000030</Asset></Item><Item><Asset>2001000023</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000048</GUID>
+          <Name>Sonda A G8 - com 10 min: +1.500 e destrava as fases seguintes</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>600000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>1500</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionUnlockAsset</Template><Values><Action /><ActionUnlockAsset><UnlockAssets><Item><Asset>2001000076</Asset></Item><Item><Asset>2001000006</Asset></Item></UnlockAssets></ActionUnlockAsset></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000041</GUID>
+          <Name>Sonda A G1 - oferta B ativa: +1.100</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionMonumentEventActive</Template><Values><Condition /><ConditionMonumentEventsActive><MonumentEventsActive><Item><MonumentEventGUID>2001000012</MonumentEventGUID></Item></MonumentEventsActive></ConditionMonumentEventsActive></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>1100</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000042</GUID>
+          <Name>Sonda A G2 - 30 s depois da oferta B: +2.200</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionMonumentEventActive</Template><Values><Condition /><ConditionMonumentEventsActive><MonumentEventsActive><Item><MonumentEventGUID>2001000012</MonumentEventGUID></Item></MonumentEventsActive></ConditionMonumentEventsActive></Values></TriggerCondition><SubTriggers><Item><SubTrigger><Template>AutoCreateTrigger</Template><Values><Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>30000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>2200</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger></Values></SubTrigger></Item></SubTriggers></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000043</GUID>
+          <Name>Sonda A G3 - oferta B ativa e marca ligada: +4.400</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionMonumentEventActive</Template><Values><Condition /><ConditionMonumentEventsActive><MonumentEventsActive><Item><MonumentEventGUID>2001000012</MonumentEventGUID></Item></MonumentEventsActive></ConditionMonumentEventsActive></Values></TriggerCondition><SubTriggers><Item><SubTrigger><Template>AutoCreateTrigger</Template><Values><Trigger><TriggerCondition><Template>ConditionUnlocked</Template><Values><Condition /><ConditionUnlocked><UnlockNeeded>2001000030</UnlockNeeded></ConditionUnlocked><ConditionPropsNegatable /></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>4400</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger></Values></SubTrigger></Item></SubTriggers></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000044</GUID>
+          <Name>Sonda A G4 - oferta A ativa e marca ligada: -550</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionMonumentEventActive</Template><Values><Condition /><ConditionMonumentEventsActive><MonumentEventsActive><Item><MonumentEventGUID>2001000011</MonumentEventGUID></Item></MonumentEventsActive></ConditionMonumentEventsActive></Values></TriggerCondition><SubTriggers><Item><SubTrigger><Template>AutoCreateTrigger</Template><Values><Trigger><TriggerCondition><Template>ConditionUnlocked</Template><Values><Condition /><ConditionUnlocked><UnlockNeeded>2001000030</UnlockNeeded></ConditionUnlocked><ConditionPropsNegatable /></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>-550</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger></Values></SubTrigger></Item></SubTriggers></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000046</GUID>
+          <Name>Sonda A G6 - oferta C ativa: +2.000 (uma vez só)</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionMonumentEventActive</Template><Values><Condition /><ConditionMonumentEventsActive><MonumentEventsActive><Item><MonumentEventGUID>2001000013</MonumentEventGUID></Item></MonumentEventsActive></ConditionMonumentEventsActive></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>2000</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000047</GUID>
+          <Name>Sonda A G7 - oferta T3 ativa: +3.300, rearma em 70 s</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionMonumentEventActive</Template><Values><Condition /><ConditionMonumentEventsActive><MonumentEventsActive><Item><MonumentEventGUID>2001000024</MonumentEventGUID></Item></MonumentEventsActive></ConditionMonumentEventsActive></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>3300</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions><ResetTrigger><Template>AutoCreateTrigger</Template><Values><Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>70000</TimeLimit></ConditionTimer></Values></TriggerCondition></Trigger></Values></ResetTrigger></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001000049</GUID>
+          <Name>Sonda A G9 - oferta P ativa: +1.300, rearma em 130 s</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionMonumentEventActive</Template><Values><Condition /><ConditionMonumentEventsActive><MonumentEventsActive><Item><MonumentEventGUID>2001000028</MonumentEventGUID></Item></MonumentEventsActive></ConditionMonumentEventsActive></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>1300</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions><ResetTrigger><Template>AutoCreateTrigger</Template><Values><Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>130000</TimeLimit></ConditionTimer></Values></TriggerCondition></Trigger></Values></ResetTrigger></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+  </ModOp>
+
+  <!-- Os prédios que o jogador coloca entram no menu de construção dos Fazendeiros -->
+  <ModOp Type="add" GUID="25000189" Path="/Values/ConstructionCategory/BuildingList">
+    <Item><Building>2001000008</Building></Item>
+    <Item><Building>2001000070</Building></Item>
+    <Item><Building>2001000071</Building></Item>
+    <Item><Building>2001000072</Building></Item>
+    <Item><Building>2001000073</Building></Item>
+  </ModOp>
+
+  <!-- Atalho para quem tem um save com a Feira Mundial pronta: a categoria de teste aparece lá também -->
+  <ModOp Type="add" GUID="1010492" Path="/Values/Monument/MonumentEventsCategories">
+    <Item><EventCategory>2001000010</EventCategory></Item>
+  </ModOp>
+</ModOps>

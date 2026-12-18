@@ -1,0 +1,232 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2001000001</GUID>
+      <Text>Sonda X1 - obra</Text>
+    </Text>
+    <Text>
+      <GUID>2001000002</GUID>
+      <Text>Sonda X2 - segunda fase de obra</Text>
+    </Text>
+    <Text>
+      <GUID>2001000003</GUID>
+      <Text>Sonda X3 - final que chega por fases</Text>
+    </Text>
+    <Text>
+      <GUID>2001000005</GUID>
+      <Text>Sonda Y1 - obra com ofertas declaradas</Text>
+    </Text>
+    <Text>
+      <GUID>2001000006</GUID>
+      <Text>Sonda Y2 - final (travado ate a marca)</Text>
+    </Text>
+    <Text>
+      <GUID>2001000008</GUID>
+      <Text>Sonda S4 - final direto do menu</Text>
+    </Text>
+    <Text>
+      <GUID>2001000010</GUID>
+      <Text>Sonda: Ferrovias</Text>
+    </Text>
+    <Text>
+      <GUID>2001000011</GUID>
+      <Text>Oferta A - madeira direta</Text>
+    </Text>
+    <Text>
+      <GUID>2001000012</GUID>
+      <Text>Oferta B - sem mao de obra</Text>
+    </Text>
+    <Text>
+      <GUID>2001000013</GUID>
+      <Text>Oferta C - madeira por pool</Text>
+    </Text>
+    <Text>
+      <GUID>2001000014</GUID>
+      <Text>Oferta D - quarta da lista</Text>
+    </Text>
+    <Text>
+      <GUID>2001000015</GUID>
+      <Text>Sonda: campo a campo</Text>
+    </Text>
+    <Text>
+      <GUID>2001000016</GUID>
+      <Text>Oferta S - so o som</Text>
+    </Text>
+    <Text>
+      <GUID>2001000017</GUID>
+      <Text>Oferta V - so a variacao</Text>
+    </Text>
+    <Text>
+      <GUID>2001000018</GUID>
+      <Text>Oferta R - so requisito e fundo</Text>
+    </Text>
+    <Text>
+      <GUID>2001000019</GUID>
+      <Text>Oferta T1 - sempre travada</Text>
+    </Text>
+    <Text>
+      <GUID>2001000020</GUID>
+      <Text>Retorno de 6.000 moedas</Text>
+    </Text>
+    <Text>
+      <GUID>2001000021</GUID>
+      <Text>Retorno de 9.000 moedas</Text>
+    </Text>
+    <Text>
+      <GUID>2001000023</GUID>
+      <Text>Oferta T2 - destrava com 1 minuto</Text>
+    </Text>
+    <Text>
+      <GUID>2001000024</GUID>
+      <Text>Oferta T3 - normal</Text>
+    </Text>
+    <Text>
+      <GUID>2001000025</GUID>
+      <Text>Sonda: travas</Text>
+    </Text>
+    <Text>
+      <GUID>2001000026</GUID>
+      <Text>Sonda: era 1 (uma oferta)</Text>
+    </Text>
+    <Text>
+      <GUID>2001000027</GUID>
+      <Text>Sonda: era 2 (duas ofertas)</Text>
+    </Text>
+    <Text>
+      <GUID>2001000028</GUID>
+      <Text>Oferta P - pequena</Text>
+    </Text>
+    <Text>
+      <GUID>2001000029</GUID>
+      <Text>Oferta P2 - pequena</Text>
+    </Text>
+    <Text>
+      <GUID>2001000031</GUID>
+      <Text>Oferta M2 - media</Text>
+    </Text>
+    <Text>
+      <GUID>2001000060</GUID>
+      <Text>Sonda S5 - final direto, molde MonumentColony</Text>
+    </Text>
+    <Text>
+      <GUID>2001000061</GUID>
+      <Text>Sonda S6 - final direto com ajustes</Text>
+    </Text>
+    <Text>
+      <GUID>2001000062</GUID>
+      <Text>Sonda S7 - final direto, eletricidade obrigatoria</Text>
+    </Text>
+    <Text>
+      <GUID>2001000065</GUID>
+      <Text>Sonda U1 - usina de teste</Text>
+    </Text>
+    <Text>
+      <GUID>2001000070</GUID>
+      <Text>Sonda P1a - pronta com ofertas, alvo livre</Text>
+    </Text>
+    <Text>
+      <GUID>2001000071</GUID>
+      <Text>Sonda P1b - igual, com a tela de obra</Text>
+    </Text>
+    <Text>
+      <GUID>2001000072</GUID>
+      <Text>Sonda P1c - pronta com ofertas, alvo travado</Text>
+    </Text>
+    <Text>
+      <GUID>2001000073</GUID>
+      <Text>Sonda P1d - com obra, tela de ofertas</Text>
+    </Text>
+    <Text>
+      <GUID>2001000075</GUID>
+      <Text>Sonda P2 - fase seguinte</Text>
+    </Text>
+    <Text>
+      <GUID>2001000076</GUID>
+      <Text>Sonda P2T - fase seguinte (travada ate 10 min)</Text>
+    </Text>
+    <Text>
+      <GUID>2001000101</GUID>
+      <Text>Categoria de teste: no mod de verdade, cada categoria é um setor da Bolsa.</Text>
+    </Text>
+    <Text>
+      <GUID>2001000102</GUID>
+      <Text>Retorno da oferta</Text>
+    </Text>
+    <Text>
+      <GUID>2001000103</GUID>
+      <Text>Oferta de teste da Sonda A.</Text>
+    </Text>
+    <Text>
+      <GUID>2001000104</GUID>
+      <Text>Escolha o tamanho da oferta</Text>
+    </Text>
+    <Text>
+      <GUID>2001000105</GUID>
+      <Text>A oferta está em andamento</Text>
+    </Text>
+    <Text>
+      <GUID>2001000106</GUID>
+      <Text>A oferta fechou</Text>
+    </Text>
+    <Text>
+      <GUID>2001000107</GUID>
+      <Text>A</Text>
+    </Text>
+    <Text>
+      <GUID>2001000108</GUID>
+      <Text>B</Text>
+    </Text>
+    <Text>
+      <GUID>2001000109</GUID>
+      <Text>C</Text>
+    </Text>
+    <Text>
+      <GUID>2001000110</GUID>
+      <Text>D</Text>
+    </Text>
+    <Text>
+      <GUID>2001000111</GUID>
+      <Text>Abrir ofertas</Text>
+    </Text>
+    <Text>
+      <GUID>2001000112</GUID>
+      <Text>Prédio de teste da Bolsa do Império. Pode demolir quando terminar.</Text>
+    </Text>
+    <Text>
+      <GUID>2001000113</GUID>
+      <Text>S</Text>
+    </Text>
+    <Text>
+      <GUID>2001000114</GUID>
+      <Text>V</Text>
+    </Text>
+    <Text>
+      <GUID>2001000115</GUID>
+      <Text>R</Text>
+    </Text>
+    <Text>
+      <GUID>2001000116</GUID>
+      <Text>T1</Text>
+    </Text>
+    <Text>
+      <GUID>2001000117</GUID>
+      <Text>T2</Text>
+    </Text>
+    <Text>
+      <GUID>2001000118</GUID>
+      <Text>T3</Text>
+    </Text>
+    <Text>
+      <GUID>2001000119</GUID>
+      <Text>P</Text>
+    </Text>
+    <Text>
+      <GUID>2001000120</GUID>
+      <Text>P</Text>
+    </Text>
+    <Text>
+      <GUID>2001000121</GUID>
+      <Text>M</Text>
+    </Text>
+  </ModOp>
+</ModOps>

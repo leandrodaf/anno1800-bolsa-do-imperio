@@ -1,0 +1,6 @@
+#!/bin/sh
+# im IX IY -> leva o mouse (sem clicar) a coordenadas da imagem a 60%; serve para abrir tooltips
+T=$(dirname "$0")
+W=$(wmctrl -l | awk '$4=="Anno" && $5=="1800"{print $1; exit}')
+GW=$(wmctrl -l -G | awk -v w="$W" '$1==w{print $5}'); LW=${SONDA_W:-1720}; OFF=${SONDA_OFF:-$(( (GW-LW)/2 ))}
+$T/gk move $(( $1*10/6 + OFF )) $(( $2*10/6 ))

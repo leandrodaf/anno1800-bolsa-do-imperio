@@ -1,0 +1,510 @@
+<ModOps>
+  <!-- Sonda C: gerado por sondas/tools/gera_sondas_bc.py. Não editar à mão. -->
+  <ModOp Type="addNextSibling" GUID="1010492">
+    <Asset>
+      <Template>Monument</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002001</GUID>
+          <Name>Sonda C D1 - painel</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/campaign/icon_court_of_justice.png</IconFilename>
+        </Standard>
+        <Building>
+          <BuildingCategoryName>100003</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+        </Building>
+        <Blocking />
+        <Cost><Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs></Cost>
+        <Object>
+          <Variations><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item><Item><Filename>data/graphics/campaign/buildings/courthouse/courthouse_04.cfg</Filename></Item></Variations>
+        </Object>
+        <Mesh />
+        <Selection>
+          <GUIType>MonumentEvent</GUIType>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values><ActionList /></Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Text />
+        <Constructable />
+        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
+        <SoundEmitter />
+        <FeedbackController />
+        <Infolayer />
+        <FactoryBase />
+        <LogisticNode><TransporterCountMax>2</TransporterCountMax></LogisticNode>
+        <Monument>
+          
+          <UnfinishedIcon>500422</UnfinishedIcon>
+          <FinishedIcon>500421</FinishedIcon>
+          <MonumentEventsCategories><Item><EventCategory>2001002010</EventCategory></Item></MonumentEventsCategories><AccessEventText>2001002111</AccessEventText>
+          <ShutdownText>6783</ShutdownText>
+          <MonumentFluff>2001002112</MonumentFluff>
+          <MonumentHeadline>2001002001</MonumentHeadline>
+          <BackgroundImage>
+            <Blueprint>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_00.png</Blueprint>
+            <PhasePlanned>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_01.png</PhasePlanned>
+            <PhaseFinished>data/ui/2kimages/main/assets16/monument_construction/monument_courtofjustice_02.png</PhaseFinished>
+            <EventSelection>data/ui/2kimages/main/assets/monument_event/bg_monument_worldfair.png</EventSelection>
+          </BackgroundImage>
+          <ProgressbarHeight>150</ProgressbarHeight>
+        </Monument>
+        <Culture />
+        <AmbientMoodProvider />
+        <Maintenance><ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed></Maintenance>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+          <MaximumHitPoints>1000</MaximumHitPoints>
+        </Attackable>
+        <Pausable />
+        <BuildingUnique />
+        <UpgradeList />
+        <Industrializable />
+        <QuestObject />
+        <Electrifiable />
+        <BusActivation />
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="addNextSibling" GUID="17003">
+    <Asset>
+      <Template>MonumentEventCategory</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002010</GUID>
+          <Name>Sonda C - categoria</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEventCategory>
+          <Events><Item><Event>2001002011</Event></Item></Events>
+          <PotentialCategoryReward>2001002102</PotentialCategoryReward>
+          <CategoryDescriptionFluff>2001002101</CategoryDescriptionFluff>
+          <CategoryBackground>data/ui/2kimages/main/assets/monument_event/bg_monument_event_architecture.png</CategoryBackground>
+          <SizeSelectionBackground>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</SizeSelectionBackground>
+        </MonumentEventCategory>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>MonumentEvent</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002011</GUID>
+          <Name>Sonda C - oferta</Name>
+          <IconFilename>data/ui/2kimages/main/3dicons/icon_architecture.png</IconFilename>
+        </Standard>
+        <Text />
+        <Locked />
+        <MonumentEvent>
+          <PreparationTime>60000</PreparationTime>
+          <EventDuration>60000</EventDuration>
+          <NeededWorkforceAmount>0</NeededWorkforceAmount><MaxUsableWorkforceAmount>0</MaxUsableWorkforceAmount>
+          <DescriptionFluff>2001002103</DescriptionFluff>
+          <BackgroundPreparation>data/ui/2kimages/main/assets/monument_event/monument_event_preparation.png</BackgroundPreparation>
+          <BackgroundRunning>data/ui/2kimages/main/assets/monument_event/monument_event_architecture.png</BackgroundRunning>
+          <SelectionText>2001002104</SelectionText>
+          <RunningText>2001002105</RunningText>
+          <RewardText>2001002106</RewardText>
+          <PotentialEventReward>2001002102</PotentialEventReward>
+          <MaxPreparationAttractiveness>400</MaxPreparationAttractiveness>
+          <MinPreparationAttractiveness>100</MinPreparationAttractiveness>
+          
+          <ShortSizeName>2001002107</ShortSizeName>
+          <RewardThresholds><Item><Reward>17015</Reward></Item><Item><Reward>17700</Reward><NeededAttractiveness>100</NeededAttractiveness></Item><Item><Reward>17703</Reward><NeededAttractiveness>200</NeededAttractiveness></Item><Item><Reward>17704</Reward><NeededAttractiveness>300</NeededAttractiveness></Item><Item><Reward>17705</Reward><NeededAttractiveness>400</NeededAttractiveness></Item></RewardThresholds>
+          <ReduceAttractivenessPerMinute>30</ReduceAttractivenessPerMinute>
+          <CooldownAfterEvent>0</CooldownAfterEvent>
+          <MonumentEventTypeSwitch>227868</MonumentEventTypeSwitch><MonumentVariations><Item><VariationIndex>1</VariationIndex></Item></MonumentVariations>
+        </MonumentEvent>
+        <Cost>
+          <Costs><Item><Ingredient>1010017</Ingredient><Amount>1000</Amount></Item></Costs>
+        </Cost>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>ValueAssetMap</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002020</GUID>
+          <Name>Sonda C - mapa de faixa de duracao</Name>
+        </Standard>
+        <ValueAssetMap>
+          <ValueAssetMap>
+            <Item><ValidFrom>-1000000</ValidFrom><Asset>2001002021</Asset></Item>
+            <Item><ValidFrom>2</ValidFrom><Asset>2001002022</Asset></Item>
+            <Item><ValidFrom>4</ValidFrom><Asset>2001002023</Asset></Item>
+          </ValueAssetMap>
+        </ValueAssetMap>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Text</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002021</GUID>
+          <Name>Sonda C - faixa curta</Name>
+        </Standard>
+        <Text />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Text</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002022</GUID>
+          <Name>Sonda C - faixa media</Name>
+        </Standard>
+        <Text />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Text</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002023</GUID>
+          <Name>Sonda C - faixa longa</Name>
+        </Standard>
+        <Text />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperSpecialEditionArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002030</GUID>
+          <Name>Sonda C - edicao silenciosa</Name>
+        </Standard>
+        <NewspaperSpecialEditionArticle>
+          <SpecialEditionHeadline>2001002120</SpecialEditionHeadline>
+          <SpecialEditionSubline>2001002121</SpecialEditionSubline>
+          <SpecialEditionImage>140723</SpecialEditionImage>
+        </NewspaperSpecialEditionArticle>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperSpecialEditionArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002031</GUID>
+          <Name>Sonda C - edicao de controle</Name>
+        </Standard>
+        <NewspaperSpecialEditionArticle>
+          <SpecialEditionHeadline>2001002122</SpecialEditionHeadline>
+          <SpecialEditionSubline>2001002123</SpecialEditionSubline>
+          <SpecialEditionImage>140723</SpecialEditionImage>
+        </NewspaperSpecialEditionArticle>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperSpecialEditionArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002032</GUID>
+          <Name>Sonda C - edicao sem nenhuma opcao</Name>
+        </Standard>
+        <NewspaperSpecialEditionArticle>
+          <SpecialEditionHeadline>2001002124</SpecialEditionHeadline>
+          <SpecialEditionSubline>2001002125</SpecialEditionSubline>
+          <SpecialEditionImage>140723</SpecialEditionImage>
+        </NewspaperSpecialEditionArticle>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperSpecialEditionArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002033</GUID>
+          <Name>Sonda C - artigo sem opcoes, espera a edicao normal</Name>
+        </Standard>
+        <NewspaperSpecialEditionArticle>
+          <SpecialEditionHeadline>2001002126</SpecialEditionHeadline>
+          <SpecialEditionSubline>2001002127</SpecialEditionSubline>
+          <SpecialEditionImage>140723</SpecialEditionImage>
+        </NewspaperSpecialEditionArticle>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperSpecialEditionArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002034</GUID>
+          <Name>Sonda C - artigo posto na fila</Name>
+        </Standard>
+        <NewspaperSpecialEditionArticle>
+          <SpecialEditionHeadline>2001002128</SpecialEditionHeadline>
+          <SpecialEditionSubline>2001002129</SpecialEditionSubline>
+          <SpecialEditionImage>140723</SpecialEditionImage>
+        </NewspaperSpecialEditionArticle>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002035</GUID>
+          <Name>Sonda C - artigo normal registrado por gatilho</Name>
+        </Standard>
+        <NewspaperArticle>
+          <Headline>2001002132</Headline>
+          <Subline>2001002133</Subline>
+          <Image>142710</Image>
+          <Category>Progress</Category>
+          <NewsPriority><StartValue>900</StartValue></NewsPriority>
+          <ArticleEffect>HappinessGlobal</ArticleEffect>
+          <EffectValue>0</EffectValue>
+        </NewspaperArticle>
+        <Locked />
+        <Trigger><TriggerCondition><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><Condition /><ConditionAlwaysTrue /></Values></TriggerCondition><ResetTrigger><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><EmptyAutoCreateValue /></Values></ResetTrigger></Trigger>
+        <TriggerSetup />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002036</GUID>
+          <Name>Sonda C - artigo normal posto na fila</Name>
+        </Standard>
+        <NewspaperArticle>
+          <Headline>2001002134</Headline>
+          <Subline>2001002135</Subline>
+          <Image>142710</Image>
+          <Category>Progress</Category>
+          <NewsPriority><StartValue>900</StartValue></NewsPriority>
+          <ArticleEffect>HappinessGlobal</ArticleEffect>
+          <EffectValue>0</EffectValue>
+        </NewspaperArticle>
+        <Locked />
+        <Trigger><TriggerCondition><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><Condition /><ConditionAlwaysTrue /></Values></TriggerCondition><ResetTrigger><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><EmptyAutoCreateValue /></Values></ResetTrigger></Trigger>
+        <TriggerSetup />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002037</GUID>
+          <Name>Sonda C - artigo normal que vale com a marca da fase 2 do ciclo 2</Name>
+        </Standard>
+        <NewspaperArticle>
+          <Headline>2001002136</Headline>
+          <Subline>2001002137</Subline>
+          <Image>142710</Image>
+          <Category>Progress</Category>
+          <NewsPriority><StartValue>900</StartValue></NewsPriority>
+          <ArticleEffect>HappinessGlobal</ArticleEffect>
+          <EffectValue>0</EffectValue>
+        </NewspaperArticle>
+        <Locked />
+        <Trigger><TriggerCondition><Template>ConditionUnlocked</Template><Values><Condition /><ConditionUnlocked><UnlockNeeded>2001001015</UnlockNeeded></ConditionUnlocked><ConditionPropsNegatable /></Values></TriggerCondition><ResetTrigger><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><EmptyAutoCreateValue /></Values></ResetTrigger></Trigger>
+        <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002051</GUID>
+          <Name>Sonda C - artigo da fase 1 do ciclo 2 (rastreador de marca)</Name>
+        </Standard>
+        <NewspaperArticle>
+          <Headline>2001002141</Headline>
+          <Subline>2001002145</Subline>
+          <Image>142710</Image>
+          <Category>Progress</Category>
+          <NewsPriority><StartValue>600</StartValue><LossOnPublish>0</LossOnPublish><RecoveryByInterval>0</RecoveryByInterval><GainByNotPublished>0</GainByNotPublished><Minimum>0</Minimum><Maximum>700</Maximum></NewsPriority>
+          <ArticleEffect>HappinessGlobal</ArticleEffect>
+          <EffectValue>0</EffectValue>
+        </NewspaperArticle>
+        <Locked />
+        <Trigger><TriggerCondition><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><Condition /><ConditionAlwaysTrue /></Values></TriggerCondition><ResetTrigger><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><EmptyAutoCreateValue /></Values></ResetTrigger></Trigger>
+        <TriggerSetup />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002052</GUID>
+          <Name>Sonda C - artigo da fase 2 do ciclo 2 (rastreador de marca)</Name>
+        </Standard>
+        <NewspaperArticle>
+          <Headline>2001002142</Headline>
+          <Subline>2001002146</Subline>
+          <Image>142710</Image>
+          <Category>Progress</Category>
+          <NewsPriority><StartValue>600</StartValue><LossOnPublish>0</LossOnPublish><RecoveryByInterval>0</RecoveryByInterval><GainByNotPublished>0</GainByNotPublished><Minimum>0</Minimum><Maximum>700</Maximum></NewsPriority>
+          <ArticleEffect>HappinessGlobal</ArticleEffect>
+          <EffectValue>0</EffectValue>
+        </NewspaperArticle>
+        <Locked />
+        <Trigger><TriggerCondition><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><Condition /><ConditionAlwaysTrue /></Values></TriggerCondition><ResetTrigger><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><EmptyAutoCreateValue /></Values></ResetTrigger></Trigger>
+        <TriggerSetup />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002053</GUID>
+          <Name>Sonda C - artigo da fase 3 do ciclo 2 (rastreador de marca)</Name>
+        </Standard>
+        <NewspaperArticle>
+          <Headline>2001002143</Headline>
+          <Subline>2001002147</Subline>
+          <Image>142710</Image>
+          <Category>Progress</Category>
+          <NewsPriority><StartValue>600</StartValue><LossOnPublish>0</LossOnPublish><RecoveryByInterval>0</RecoveryByInterval><GainByNotPublished>0</GainByNotPublished><Minimum>0</Minimum><Maximum>700</Maximum></NewsPriority>
+          <ArticleEffect>HappinessGlobal</ArticleEffect>
+          <EffectValue>0</EffectValue>
+        </NewspaperArticle>
+        <Locked />
+        <Trigger><TriggerCondition><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><Condition /><ConditionAlwaysTrue /></Values></TriggerCondition><ResetTrigger><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><EmptyAutoCreateValue /></Values></ResetTrigger></Trigger>
+        <TriggerSetup />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>NewspaperArticle</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002054</GUID>
+          <Name>Sonda C - artigo de predio construido (rastreador de obra)</Name>
+        </Standard>
+        <NewspaperArticle>
+          <Headline>2001002148</Headline>
+          <Subline>2001002149</Subline>
+          <Image>142710</Image>
+          <Category>Progress</Category>
+          <NewsPriority><StartValue>600</StartValue><LossOnPublish>0</LossOnPublish><RecoveryByInterval>0</RecoveryByInterval><GainByNotPublished>0</GainByNotPublished><Minimum>0</Minimum><Maximum>700</Maximum></NewsPriority>
+          <ArticleEffect>HappinessGlobal</ArticleEffect>
+          <EffectValue>0</EffectValue>
+        </NewspaperArticle>
+        <Locked />
+        <Trigger><TriggerCondition><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><Condition /><ConditionAlwaysTrue /></Values></TriggerCondition><ResetTrigger><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><EmptyAutoCreateValue /></Values></ResetTrigger></Trigger>
+        <TriggerSetup />
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="addNextSibling" GUID="130248">
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002043</GUID>
+          <Name>Sonda C - 40 s: notificacao lateral (+1.100)</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>40000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionNotification</Template><Values><Action /><ActionNotification><Notification><IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset><Values><SideNotification><IconAsset>114295</IconAsset><NotificationSideTitle>2001002130</NotificationSideTitle><FilterType>Items</FilterType><HasJumpLocation>0</HasJumpLocation></SideNotification><BaseNotification><NotificationText>2001002131</NotificationText></BaseNotification><NotificationSubtitle /></Values></Notification></ActionNotification></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>1100</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002044</GUID>
+          <Name>Sonda C - 50 s: artigo forcado sem opcoes (+1.200)</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>50000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionForceNewspaper</Template><Values><Action /><ActionForceNewspaper><Articles><Item><Article>2001002033</Article></Item></Articles></ActionForceNewspaper></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>1200</ResourceAmount></ActionAddResource></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002045</GUID>
+          <Name>Sonda C - 400 s: artigo posto na fila (+1.300)</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>400000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>1300</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionQueueNewspaperArticle</Template><Values><Action /><ActionQueueNewspaperArticle><Article>2001002034</Article></ActionQueueNewspaperArticle></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002046</GUID>
+          <Name>Sonda C - 30 s: registra o artigo normal (+1.400)</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>30000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>1400</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionRegisterTrigger</Template><Values><Action /><ActionRegisterTrigger><TriggerAsset>2001002035</TriggerAsset></ActionRegisterTrigger></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001002047</GUID>
+          <Name>Sonda C - 35 s: poe o artigo normal na fila (+1.600)</Name>
+        </Standard>
+        <Trigger><TriggerCondition><Template>ConditionTimer</Template><Values><Condition /><ConditionTimer><TimeLimit>35000</TimeLimit></ConditionTimer></Values></TriggerCondition><TriggerActions><Item><TriggerAction><Template>ActionAddResource</Template><Values><Action /><ActionAddResource><Resource>1010017</Resource><ResourceAmount>1600</ResourceAmount></ActionAddResource></Values></TriggerAction></Item><Item><TriggerAction><Template>ActionQueueNewspaperArticle</Template><Values><Action /><ActionQueueNewspaperArticle><Article>2001002036</Article></ActionQueueNewspaperArticle></Values></TriggerAction></Item></TriggerActions></Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="add" GUID="25000189" Path="/Values/ConstructionCategory/BuildingList">
+    <Item><Building>2001002001</Building></Item>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/EarlyGame/MinNewspaperInterval">
+    <MinNewspaperInterval>120000</MinNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/EarlyGame/MaxNewspaperInterval">
+    <MaxNewspaperInterval>150000</MaxNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/EarlyMidGame/MinNewspaperInterval">
+    <MinNewspaperInterval>120000</MinNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/EarlyMidGame/MaxNewspaperInterval">
+    <MaxNewspaperInterval>150000</MaxNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/MidGame/MinNewspaperInterval">
+    <MinNewspaperInterval>120000</MinNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/MidGame/MaxNewspaperInterval">
+    <MaxNewspaperInterval>150000</MaxNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/LateMidGame/MinNewspaperInterval">
+    <MinNewspaperInterval>120000</MinNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/LateMidGame/MaxNewspaperInterval">
+    <MaxNewspaperInterval>150000</MaxNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/LateGame/MinNewspaperInterval">
+    <MinNewspaperInterval>120000</MinNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/LateGame/MaxNewspaperInterval">
+    <MaxNewspaperInterval>150000</MaxNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/EndGame/MinNewspaperInterval">
+    <MinNewspaperInterval>120000</MinNewspaperInterval>
+  </ModOp>
+  <ModOp Type="replace" GUID="140066" Path="/Values/NewspaperBalancing/NewspaperIntervalConfig/EndGame/MaxNewspaperInterval">
+    <MaxNewspaperInterval>150000</MaxNewspaperInterval>
+  </ModOp>
+  <ModOp Type="add" GUID="140093" Path="/Values/UnlockNewsTracker/UnlockNews">
+    <Item><UnlockAsset>2001001014</UnlockAsset><Article>2001002051</Article></Item>
+    <Item><UnlockAsset>2001001015</UnlockAsset><Article>2001002052</Article></Item>
+    <Item><UnlockAsset>2001001016</UnlockAsset><Article>2001002053</Article></Item>
+  </ModOp>
+  <ModOp Type="add" GUID="140099" Path="/Values/ObjectBuildNewsTracker/ObjectNews">
+    <Item><Object>2001000008</Object><Article>2001002054</Article><TriggerFilter>Always</TriggerFilter></Item>
+  </ModOp>
+</ModOps>

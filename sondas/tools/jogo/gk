@@ -1,0 +1,15 @@
+#!/bin/sh
+# gk click X Y | rclick X Y | key K | move X Y | type TEXTO   (coordenadas da tela real; só age se a janela do Anno estiver ativa)
+W=$(wmctrl -l | awk '$4=="Anno" && $5=="1800"{print $1; exit}')
+[ -z "$W" ] && { echo "janela do Anno nao encontrada"; exit 1; }
+xdotool windowactivate --sync $(printf '%d' "$W") 2>/dev/null; sleep 0.3
+A=$(xdotool getactivewindow getwindowname 2>/dev/null)
+[ "$A" = "Anno 1800" ] || { echo "janela ativa nao e o Anno: $A"; exit 1; }
+case "$1" in
+ click) xdotool mousemove "$2" "$3"; sleep 0.25; xdotool mousedown 1; sleep 0.08; xdotool mouseup 1;;
+ rclick) xdotool mousemove "$2" "$3"; sleep 0.25; xdotool mousedown 3; sleep 0.08; xdotool mouseup 3;;
+ move) xdotool mousemove "$2" "$3";;
+ key) xdotool key --delay 80 "$2";;
+ type) xdotool type --delay 60 "$2";;
+esac
+sleep "${GKWAIT:-1}"

@@ -1,0 +1,19 @@
+# Gerados (python3 mod/tools/gera_mod.py)
+mod/build/
+mod/build-rapido/
+mod/publicacao/*.zip
+
+# Gerados (python3 mod/tools/arte.py)
+mod/arte/dds/
+
+# Capturas cruas do jogo (a galeria final fica em mod/publicacao/galeria/)
+mod/publicacao/capturas/
+
+# Saves pessoais do jogo
+sondas/backup-saves-*/
+
+# Estado local do Obsidian
+.obsidian/workspace*.json
+
+__pycache__/
+*.pyc

@@ -1,0 +1,8 @@
+# Arquivos do jogo e do modelo do jje1000: guardar byte a byte, sem converter fim de linha
+*.cfg -text
+*.ifo -text
+*.cf7 -text
+*.fc -text
+*.rdm binary
+*.dds binary
+*.rdp binary

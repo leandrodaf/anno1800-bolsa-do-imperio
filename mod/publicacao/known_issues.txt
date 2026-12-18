@@ -1,0 +1,4 @@
+One base-game label is shared with the World Fair: during an offer, the reward tooltip reads "Exhibitor donation".
+The productivity effect during a Boom has not yet been checked in every industry.
+Returns, bonuses, losses and durations are first-version numbers and may change.
+Multiplayer and co-op are not supported (untested).

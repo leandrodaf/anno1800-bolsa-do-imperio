@@ -1,0 +1,18 @@
+{
+  "Version": "0.5.0",
+  "ModID": "bolsa-imperio-sonda-b",
+  "Category": {
+    "English": "Test"
+  },
+  "ModName": {
+    "English": "Bolsa do Império - Sonda B (ciclo)"
+  },
+  "Description": {
+    "English": "Mod de teste descartável do projeto Imperial Exchange (Bolsa do Império). Não use numa partida que você queira manter."
+  },
+  "CreatorName": "leandrodaf",
+  "DLCDependencies": [],
+  "ModDependencies": [],
+  "IncompatibleIds": [],
+  "LoadAfterIds": []
+}

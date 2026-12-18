@@ -1,0 +1,9 @@
+#!/bin/sh
+# shot nome [escala%] -> captura a área de jogo (1720 de largura, centralizada) da janela do Anno
+mkdir -p "${SONDA_SHOTS:-/tmp/sonda-shots}"
+W=$(wmctrl -l | awk '$4=="Anno" && $5=="1800"{print $1; exit}')
+[ -z "$W" ] && { echo "janela do Anno nao encontrada"; wmctrl -l | cut -c1-80; exit 1; }
+O=${SONDA_SHOTS:-/tmp/sonda-shots}/$1.jpg
+GW=$(wmctrl -l -G | awk -v w="$W" '$1==w{print $5}')
+LW=${SONDA_W:-1720}; OFF=${SONDA_OFF:-$(( (GW-LW)/2 ))}
+import -window "$W" -crop ${LW}x1440+${OFF}+0 +repage -resize "${2:-60}%" -quality 80 "$O" 2>/dev/null && echo "$O $(identify -format '%wx%h' "$O") off=$OFF"

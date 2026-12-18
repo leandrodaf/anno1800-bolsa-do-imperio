@@ -1,0 +1,18 @@
+{
+  "Version": "0.6.0",
+  "ModID": "bolsa-imperio-sonda-a",
+  "Category": {
+    "English": "Test"
+  },
+  "ModName": {
+    "English": "Bolsa do Império - Sonda A (monumento e ofertas)"
+  },
+  "Description": {
+    "English": "Mod de teste descartável do projeto Imperial Exchange (Bolsa do Império). Não use numa partida que você queira manter."
+  },
+  "CreatorName": "leandrodaf",
+  "DLCDependencies": [],
+  "ModDependencies": [],
+  "IncompatibleIds": [],
+  "LoadAfterIds": []
+}

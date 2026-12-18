@@ -1,0 +1,13 @@
+#!/bin/sh
+# watch N INTERVALO NOME -> N recortes do saldo, um a cada INTERVALO s, empilhados numa imagem
+S=${SONDA_SHOTS:-/tmp/sonda-shots}
+mkdir -p "${SONDA_SHOTS:-/tmp/sonda-shots}"
+W=$(wmctrl -l | awk '$4=="Anno" && $5=="1800"{print $1; exit}')
+GW=$(wmctrl -l -G | awk -v w="$W" '$1==w{print $5}'); LW=${SONDA_W:-1720}; OFF=${SONDA_OFF:-$(( (GW-LW)/2 ))}
+rm -f $S/w_*.png
+i=0; while [ $i -lt $1 ]; do
+  import -window "$W" -crop 330x34+$((OFF+70))+0 +repage $S/w_$(printf %02d $i).png 2>/dev/null
+  convert $S/w_$(printf %02d $i).png -gravity East -background black -splice 150x0 -fill white -pointsize 20 -annotate +5+0 "$(date +%H:%M:%S)" $S/w_$(printf %02d $i).png
+  i=$((i+1)); [ $i -lt $1 ] && sleep $2
+done
+convert $S/w_*.png -append $S/$3.png; echo $S/$3.png

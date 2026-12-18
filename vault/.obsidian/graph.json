@@ -1,0 +1,39 @@
+{
+ "colorGroups": [
+  {
+   "query": "path:\"02 - Sistemas\"",
+   "color": {
+    "a": 1,
+    "rgb": 5431378
+   }
+  },
+  {
+   "query": "path:\"03 - Eras\"",
+   "color": {
+    "a": 1,
+    "rgb": 14701138
+   }
+  },
+  {
+   "query": "path:\"04 - Conte\u00fado\"",
+   "color": {
+    "a": 1,
+    "rgb": 11621088
+   }
+  },
+  {
+   "query": "path:\"05 - Refer\u00eancias\"",
+   "color": {
+    "a": 1,
+    "rgb": 5419488
+   }
+  },
+  {
+   "query": "path:\"01 - Vis\u00e3o\"",
+   "color": {
+    "a": 1,
+    "rgb": 14725458
+   }
+  }
+ ]
+}

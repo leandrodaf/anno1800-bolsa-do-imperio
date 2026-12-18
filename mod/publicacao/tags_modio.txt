@@ -1,0 +1,16 @@
+Tags sugeridas para o mod.io (Imperial Exchange (Bolsa do Império), v1.0)
+
+Confirmar no formulário de envio do mod.io: só marcar as que aparecerem lá.
+
+Certa
+- Gameplay: é a categoria do modinfo.json ("Category": "Gameplay") e a do nome da pasta.
+
+Suposições (nomes típicos das categorias de mods do Anno 1800; podem não existir com este nome)
+- Economy: o mod mexe com dinheiro, investimento e retorno.
+- Buildings: acrescenta um prédio novo (com três fases).
+- Language: English e Portuguese, se o mod.io tiver tags de idioma (o pacote em português vem junto).
+- Base game / No DLC: se o mod.io tiver tags de DLC exigido, marcar só o jogo base.
+
+Não usar
+- Translation: o pacote em português é parte do mod, não uma tradução avulsa.
+- Multiplayer / Co-op: não suportado (D16).

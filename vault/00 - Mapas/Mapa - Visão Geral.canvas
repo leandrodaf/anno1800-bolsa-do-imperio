@@ -1,0 +1,422 @@
+{
+ "nodes": [
+  {
+   "id": "visao",
+   "type": "text",
+   "text": "# 🏛️ Bolsa do Império\nDinheiro parado vira **capital de risco**.\nO que decide o lucro é **a informação**.",
+   "x": 600,
+   "y": -520,
+   "width": 420,
+   "height": 160,
+   "color": "6"
+  },
+  {
+   "id": "pilares",
+   "type": "file",
+   "file": "01 - Visão/Pilares de Design.md",
+   "x": 100,
+   "y": -520,
+   "width": 360,
+   "height": 160,
+   "color": "6"
+  },
+  {
+   "id": "tedio",
+   "type": "file",
+   "file": "01 - Visão/Regras Anti-Tédio.md",
+   "x": 1160,
+   "y": -520,
+   "width": 360,
+   "height": 160,
+   "color": "6"
+  },
+  {
+   "id": "g_sis",
+   "type": "group",
+   "label": "⚙️ Sistemas",
+   "x": -60,
+   "y": -260,
+   "width": 1740,
+   "height": 560
+  },
+  {
+   "id": "bolsa",
+   "type": "file",
+   "file": "02 - Sistemas/Bolsa do Império (Prédio Central).md",
+   "x": 640,
+   "y": -220,
+   "width": 340,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "fluxo",
+   "type": "file",
+   "file": "02 - Sistemas/Fluxo da Informação.md",
+   "x": 640,
+   "y": 60,
+   "width": 340,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "ciclo",
+   "type": "file",
+   "file": "02 - Sistemas/Ciclo de Mercado.md",
+   "x": 1180,
+   "y": -220,
+   "width": 320,
+   "height": 160
+  },
+  {
+   "id": "prev",
+   "type": "file",
+   "file": "02 - Sistemas/Precisão da Previsão.md",
+   "x": 1180,
+   "y": 60,
+   "width": 320,
+   "height": 160
+  },
+  {
+   "id": "acoes",
+   "type": "file",
+   "file": "02 - Sistemas/Ações de Ilhas.md",
+   "x": 0,
+   "y": -220,
+   "width": 320,
+   "height": 160
+  },
+  {
+   "id": "ofertas",
+   "type": "file",
+   "file": "02 - Sistemas/Ofertas da Bolsa.md",
+   "x": 340,
+   "y": -90,
+   "width": 280,
+   "height": 170,
+   "color": "4"
+  },
+  {
+   "id": "emp",
+   "type": "file",
+   "file": "02 - Sistemas/Empreendimentos.md",
+   "x": 0,
+   "y": 60,
+   "width": 320,
+   "height": 160
+  },
+  {
+   "id": "g_eras",
+   "type": "group",
+   "label": "🕰️ Eras da informação",
+   "x": -60,
+   "y": 380,
+   "width": 1740,
+   "height": 260
+  },
+  {
+   "id": "e1",
+   "type": "file",
+   "file": "03 - Eras/Era 1 - Boatos.md",
+   "x": -20,
+   "y": 420,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "e2",
+   "type": "file",
+   "file": "03 - Eras/Era 2 - Boletim Comercial.md",
+   "x": 320,
+   "y": 420,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "e3",
+   "type": "file",
+   "file": "03 - Eras/Era 3 - Telégrafo.md",
+   "x": 660,
+   "y": 420,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "e4",
+   "type": "file",
+   "file": "03 - Eras/Era 4 - Pregão.md",
+   "x": 1000,
+   "y": 420,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "e5",
+   "type": "file",
+   "file": "03 - Eras/Era 5 - Análise.md",
+   "x": 1340,
+   "y": 420,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "g_cont",
+   "type": "group",
+   "label": "📰 Conteúdo",
+   "x": -60,
+   "y": 720,
+   "width": 840,
+   "height": 400
+  },
+  {
+   "id": "evt",
+   "type": "file",
+   "file": "04 - Conteúdo/Eventos de Mercado.md",
+   "x": -20,
+   "y": 760,
+   "width": 380,
+   "height": 160
+  },
+  {
+   "id": "cat",
+   "type": "file",
+   "file": "04 - Conteúdo/Catálogo de Empreendimentos.md",
+   "x": 380,
+   "y": 760,
+   "width": 380,
+   "height": 160
+  },
+  {
+   "id": "man",
+   "type": "file",
+   "file": "04 - Conteúdo/Manchetes de Jornal.md",
+   "x": -20,
+   "y": 940,
+   "width": 380,
+   "height": 160
+  },
+  {
+   "id": "pers",
+   "type": "file",
+   "file": "04 - Conteúdo/Personagens.md",
+   "x": 380,
+   "y": 940,
+   "width": 380,
+   "height": 160
+  },
+  {
+   "id": "g_ref",
+   "type": "group",
+   "label": "📚 Base (pesquisa)",
+   "x": 840,
+   "y": 720,
+   "width": 840,
+   "height": 400,
+   "color": "5"
+  },
+  {
+   "id": "van",
+   "type": "file",
+   "file": "05 - Referências/Sistemas Vanilla Reaproveitados.md",
+   "x": 880,
+   "y": 760,
+   "width": 380,
+   "height": 160
+  },
+  {
+   "id": "hist",
+   "type": "file",
+   "file": "05 - Referências/História - Informação Financeira no Século XIX.md",
+   "x": 1280,
+   "y": 760,
+   "width": 380,
+   "height": 160
+  },
+  {
+   "id": "modio",
+   "type": "file",
+   "file": "05 - Referências/Pesquisa no mod.io.md",
+   "x": 880,
+   "y": 940,
+   "width": 380,
+   "height": 160
+  },
+  {
+   "id": "q",
+   "type": "file",
+   "file": "06 - Em Aberto/Questões Técnicas em Aberto.md",
+   "x": 1280,
+   "y": 940,
+   "width": 380,
+   "height": 160,
+   "color": "2"
+  }
+ ],
+ "edges": [
+  {
+   "id": "visao-bolsa",
+   "fromNode": "visao",
+   "fromSide": "bottom",
+   "toNode": "bolsa",
+   "toSide": "top",
+   "label": "centraliza"
+  },
+  {
+   "id": "pilares-visao",
+   "fromNode": "pilares",
+   "fromSide": "right",
+   "toNode": "visao",
+   "toSide": "left"
+  },
+  {
+   "id": "visao-tedio",
+   "fromNode": "visao",
+   "fromSide": "right",
+   "toNode": "tedio",
+   "toSide": "left"
+  },
+  {
+   "id": "bolsa-fluxo",
+   "fromNode": "bolsa",
+   "fromSide": "bottom",
+   "toNode": "fluxo",
+   "toSide": "top",
+   "label": "libera fontes"
+  },
+  {
+   "id": "bolsa-ciclo",
+   "fromNode": "bolsa",
+   "fromSide": "right",
+   "toNode": "ciclo",
+   "toSide": "left",
+   "label": "mostra"
+  },
+  {
+   "id": "bolsa-acoes",
+   "fromNode": "bolsa",
+   "fromSide": "left",
+   "toNode": "acoes",
+   "toSide": "right",
+   "label": "informa"
+  },
+  {
+   "id": "fluxo-prev",
+   "fromNode": "fluxo",
+   "fromSide": "right",
+   "toNode": "prev",
+   "toSide": "left",
+   "label": "define"
+  },
+  {
+   "id": "ciclo-prev",
+   "fromNode": "ciclo",
+   "fromSide": "bottom",
+   "toNode": "prev",
+   "toSide": "top",
+   "label": "previsto por"
+  },
+  {
+   "id": "fluxo-e3",
+   "fromNode": "fluxo",
+   "fromSide": "bottom",
+   "toNode": "e3",
+   "toSide": "top",
+   "label": "escada",
+   "color": "1"
+  },
+  {
+   "id": "e1-e2",
+   "fromNode": "e1",
+   "fromSide": "right",
+   "toNode": "e2",
+   "toSide": "left"
+  },
+  {
+   "id": "e2-e3",
+   "fromNode": "e2",
+   "fromSide": "right",
+   "toNode": "e3",
+   "toSide": "left"
+  },
+  {
+   "id": "e3-e4",
+   "fromNode": "e3",
+   "fromSide": "right",
+   "toNode": "e4",
+   "toSide": "left"
+  },
+  {
+   "id": "e4-e5",
+   "fromNode": "e4",
+   "fromSide": "right",
+   "toNode": "e5",
+   "toSide": "left"
+  },
+  {
+   "id": "ciclo-evt",
+   "fromNode": "ciclo",
+   "fromSide": "bottom",
+   "toNode": "evt",
+   "toSide": "top",
+   "label": "conteúdo"
+  },
+  {
+   "id": "emp-cat",
+   "fromNode": "emp",
+   "fromSide": "bottom",
+   "toNode": "cat",
+   "toSide": "top",
+   "label": "conteúdo"
+  },
+  {
+   "id": "evt-man",
+   "fromNode": "evt",
+   "fromSide": "bottom",
+   "toNode": "man",
+   "toSide": "top",
+   "label": "vira manchete"
+  },
+  {
+   "id": "van-bolsa",
+   "fromNode": "van",
+   "fromSide": "top",
+   "toNode": "bolsa",
+   "toSide": "bottom",
+   "label": "reaproveita",
+   "color": "5"
+  },
+  {
+   "id": "hist-e4",
+   "fromNode": "hist",
+   "fromSide": "top",
+   "toNode": "e4",
+   "toSide": "bottom",
+   "label": "base histórica",
+   "color": "5"
+  },
+  {
+   "id": "bolsa-ofertas",
+   "fromNode": "bolsa",
+   "fromSide": "left",
+   "toNode": "ofertas",
+   "toSide": "right",
+   "label": "hospeda"
+  },
+  {
+   "id": "ofertas-emp",
+   "fromNode": "ofertas",
+   "fromSide": "bottom",
+   "toNode": "emp",
+   "toSide": "right",
+   "label": "financia"
+  },
+  {
+   "id": "ciclo-ofertas",
+   "fromNode": "ciclo",
+   "fromSide": "bottom",
+   "toNode": "ofertas",
+   "toSide": "top",
+   "label": "decide o retorno"
+  }
+ ]
+}

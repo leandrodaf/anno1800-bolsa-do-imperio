@@ -1,0 +1,398 @@
+{
+ "nodes": [
+  {
+   "id": "titulo",
+   "type": "text",
+   "text": "# 📡 Fluxo da Informação\n**Quanto mais você sabe, menor a margem.**\nFonte → Canal → Decisão do jogador",
+   "x": 0,
+   "y": -360,
+   "width": 760,
+   "height": 150,
+   "color": "1"
+  },
+  {
+   "id": "fluxonote",
+   "type": "file",
+   "file": "02 - Sistemas/Fluxo da Informação.md",
+   "x": 820,
+   "y": -360,
+   "width": 360,
+   "height": 150,
+   "color": "1"
+  },
+  {
+   "id": "prevnote",
+   "type": "file",
+   "file": "02 - Sistemas/Precisão da Previsão.md",
+   "x": 1240,
+   "y": -360,
+   "width": 360,
+   "height": 150
+  },
+  {
+   "id": "r0",
+   "type": "text",
+   "text": "**Quem**",
+   "x": -260,
+   "y": 0,
+   "width": 220,
+   "height": 110
+  },
+  {
+   "id": "r1",
+   "type": "text",
+   "text": "**Fonte histórica**",
+   "x": -260,
+   "y": 150,
+   "width": 220,
+   "height": 110
+  },
+  {
+   "id": "r2",
+   "type": "text",
+   "text": "**Canal no jogo**",
+   "x": -260,
+   "y": 300,
+   "width": 220,
+   "height": 110
+  },
+  {
+   "id": "r3",
+   "type": "text",
+   "text": "**Precisão · margem**",
+   "x": -260,
+   "y": 450,
+   "width": 220,
+   "height": 110
+  },
+  {
+   "id": "era0",
+   "type": "file",
+   "file": "03 - Eras/Era 1 - Boatos.md",
+   "x": 0,
+   "y": -170,
+   "width": 320,
+   "height": 140,
+   "color": "1"
+  },
+  {
+   "id": "c0_0",
+   "type": "text",
+   "text": "Fazendeiros / Operários",
+   "x": 0,
+   "y": 0,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c0_1",
+   "type": "text",
+   "text": "Cais, cartas, navios",
+   "x": 0,
+   "y": 150,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c0_2",
+   "type": "text",
+   "text": "📰 Jornal (vago)",
+   "x": 0,
+   "y": 300,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c0_3",
+   "type": "text",
+   "text": "~40% · retorno ×1.6",
+   "x": 0,
+   "y": 450,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "era1",
+   "type": "file",
+   "file": "03 - Eras/Era 2 - Boletim Comercial.md",
+   "x": 360,
+   "y": -170,
+   "width": 320,
+   "height": 140,
+   "color": "2"
+  },
+  {
+   "id": "c1_0",
+   "type": "text",
+   "text": "Artesãos",
+   "x": 360,
+   "y": 0,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c1_1",
+   "type": "text",
+   "text": "Página comercial dos jornais",
+   "x": 360,
+   "y": 150,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c1_2",
+   "type": "text",
+   "text": "📰 Boletim + 🔔",
+   "x": 360,
+   "y": 300,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c1_3",
+   "type": "text",
+   "text": "~60% · ×1.3",
+   "x": 360,
+   "y": 450,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "era2",
+   "type": "file",
+   "file": "03 - Eras/Era 3 - Telégrafo.md",
+   "x": 720,
+   "y": -170,
+   "width": 320,
+   "height": 140,
+   "color": "3"
+  },
+  {
+   "id": "c2_0",
+   "type": "text",
+   "text": "Engenheiros + eletricidade",
+   "x": 720,
+   "y": 0,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c2_1",
+   "type": "text",
+   "text": "Telégrafo (1844+)",
+   "x": 720,
+   "y": 150,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c2_2",
+   "type": "text",
+   "text": "🖱️ Tooltip da Bolsa",
+   "x": 720,
+   "y": 300,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c2_3",
+   "type": "text",
+   "text": "~85% · ×1.1",
+   "x": 720,
+   "y": 450,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "era3",
+   "type": "file",
+   "file": "03 - Eras/Era 4 - Pregão.md",
+   "x": 1080,
+   "y": -170,
+   "width": 320,
+   "height": 140,
+   "color": "4"
+  },
+  {
+   "id": "c3_0",
+   "type": "text",
+   "text": "Investidores",
+   "x": 1080,
+   "y": 0,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c3_1",
+   "type": "text",
+   "text": "Ticker (1867)",
+   "x": 1080,
+   "y": 150,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c3_2",
+   "type": "text",
+   "text": "🖱️ Tooltip contínuo + 🔔",
+   "x": 1080,
+   "y": 300,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c3_3",
+   "type": "text",
+   "text": "~95% · ×1.0",
+   "x": 1080,
+   "y": 450,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "era4",
+   "type": "file",
+   "file": "03 - Eras/Era 5 - Análise.md",
+   "x": 1440,
+   "y": -170,
+   "width": 320,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "c4_0",
+   "type": "text",
+   "text": "Estudiosos (DLC)",
+   "x": 1440,
+   "y": 0,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c4_1",
+   "type": "text",
+   "text": "Pesquisa / estatística",
+   "x": 1440,
+   "y": 150,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c4_2",
+   "type": "text",
+   "text": "🎩 Item Analista",
+   "x": 1440,
+   "y": 300,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "c4_3",
+   "type": "text",
+   "text": "+5%/item",
+   "x": 1440,
+   "y": 450,
+   "width": 320,
+   "height": 110
+  },
+  {
+   "id": "decisao",
+   "type": "text",
+   "text": "## 🎯 O jogador responde\n1. O mercado vai bem?\n2. O que vem depois?\n3. Meu dinheiro rende?",
+   "x": 0,
+   "y": 640,
+   "width": 760,
+   "height": 170,
+   "color": "4"
+  },
+  {
+   "id": "antitedio",
+   "type": "text",
+   "text": "## 🛋️ Sem tédio\nJornal só nas viradas · tooltip sob demanda · nada obrigatório",
+   "x": 820,
+   "y": 640,
+   "width": 780,
+   "height": 170,
+   "color": "6"
+  },
+  {
+   "id": "tedionote",
+   "type": "file",
+   "file": "01 - Visão/Regras Anti-Tédio.md",
+   "x": 1660,
+   "y": 640,
+   "width": 340,
+   "height": 170,
+   "color": "6"
+  }
+ ],
+ "edges": [
+  {
+   "id": "era0-era1",
+   "fromNode": "era0",
+   "fromSide": "right",
+   "toNode": "era1",
+   "toSide": "left",
+   "label": "evolui"
+  },
+  {
+   "id": "era1-era2",
+   "fromNode": "era1",
+   "fromSide": "right",
+   "toNode": "era2",
+   "toSide": "left",
+   "label": "evolui"
+  },
+  {
+   "id": "era2-era3",
+   "fromNode": "era2",
+   "fromSide": "right",
+   "toNode": "era3",
+   "toSide": "left",
+   "label": "evolui"
+  },
+  {
+   "id": "era3-era4",
+   "fromNode": "era3",
+   "fromSide": "right",
+   "toNode": "era4",
+   "toSide": "left",
+   "label": "evolui"
+  },
+  {
+   "id": "c0_3-decisao",
+   "fromNode": "c0_3",
+   "fromSide": "bottom",
+   "toNode": "decisao",
+   "toSide": "top"
+  },
+  {
+   "id": "c4_3-antitedio",
+   "fromNode": "c4_3",
+   "fromSide": "bottom",
+   "toNode": "antitedio",
+   "toSide": "top"
+  },
+  {
+   "id": "antitedio-tedionote",
+   "fromNode": "antitedio",
+   "fromSide": "right",
+   "toNode": "tedionote",
+   "toSide": "left"
+  },
+  {
+   "id": "titulo-fluxonote",
+   "fromNode": "titulo",
+   "fromSide": "right",
+   "toNode": "fluxonote",
+   "toSide": "left"
+  },
+  {
+   "id": "fluxonote-prevnote",
+   "fromNode": "fluxonote",
+   "fromSide": "right",
+   "toNode": "prevnote",
+   "toSide": "left"
+  }
+ ]
+}
