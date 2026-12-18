@@ -41,9 +41,9 @@ import xml.dom.minidom
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-from textos_v03 import TEXTOS, TEXTOS_BOATOS  # noqa: E402
+from textos_v03 import TEXTOS, TEXTOS_AJUDA, TEXTOS_BOATOS, TEXTOS_DISPUTA  # noqa: E402
 
-VERSAO = "1.1.1"
+VERSAO = "1.2.0"
 ARTE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "arte"))
 MOD_ID = "imperial-exchange"
 MOD_ID_PT = "imperial-exchange-ptbr"
@@ -71,6 +71,8 @@ def G(n):
 #   1000–1099 v0.3: categorias, ofertas, prêmios do Tesouro, marcas e contadores, buffs e jornal novos
 #   1200–1399 v0.3: gatilhos do ciclo, da previsão e do fechamento · 2000–2999 textos soltos
 #   v1.1 (Boatos da Era 1): 1009–1014 textos · 1170–1175 marcas e artigos · 1195–1198 marcas · 1359–1366 gatilhos
+#   v1.2 (oferta disputada): 3000–3012 contador, marcas e artigos · 3020–3059 marcas por oferta · 3060–3167 gatilhos
+#   (3070–3095 em rivais.py) · 3200–3222 textos
 # Aposentados (estado de versões anteriores num save; não reusar): 40–54, 58–59, 61–76, 122–125, 130–147, 200–499,
 # 1260–1358 (pagamentos da v0.3 e do primeiro teste da v1.0: o save guarda o gatilho antigo com o GUID).
 SETORES = ("fer", "min", "pla")                # setores do ciclo, na ordem do código de fase
@@ -133,6 +135,31 @@ T_BOATOS_LIGA, T_BOATO_RELOGIO, R_BOATO = G(1359), G(1360), G(1361)
 R_PRIMEIRO = {s: G(1362 + i) for i, s in enumerate(SETORES)}
 R_PRIMEIRO_SEM = G(1365)
 T_BOATO_PRIMEIRO = G(1366)
+# v1.2: oferta disputada (D39). Com rival de IA vivo, cada ciclo sorteia um setor disputado; a oferta guarda,
+# ao abrir, se o seu setor estava disputado, e o fechamento acerta −2% (disputada) ou +1% (livre) do aporte.
+C_RIVAIS = G(3000)                             # rivais de IA na partida e não derrotados (rivais.py conta)
+HA_RIVAL, PEDE_DISP, PEDE_AVISO_DISP = G(3001), G(3002), G(3003)
+DISP = {s: G(3004 + i) for i, s in enumerate(SETORES)}         # setor disputado neste ciclo (um por vez)
+LIVRE = {s: G(3007 + i) for i, s in enumerate(SETORES)}        # setor livre neste ciclo
+ART_DISP = {s: G(3010 + i) for i, s in enumerate(SETORES)}
+_OF9 = [(s, t) for s in ("fer", "min", "pla") for t in ("P", "M", "G")]
+PEDE_OF = {k: G(3020 + i) for i, k in enumerate(_OF9)}         # pedido: guardar a disputa na abertura da oferta
+DISP_OF = {k: G(3030 + i) for i, k in enumerate(_OF9)}         # a oferta abriu num setor disputado
+LIVRE_OF = {k: G(3040 + i) for i, k in enumerate(_OF9)}        # a oferta abriu num setor livre
+FECHOU_D = {k: G(3050 + i) for i, k in enumerate(_OF9)}        # marca de passagem do acerto da disputa
+T_HA_LIGA, T_HA_DESLIGA, R_DISP = G(3060), G(3061), G(3062)
+R_AVISO_DISP = {s: G(3063 + i) for i, s in enumerate(SETORES)}
+T_ABRE = {k: G(3100 + i) for i, k in enumerate(_OF9)}
+G_GUARDA0, G_ACERTO0 = 3110, 3150             # blocos: 4 e 2 gatilhos por oferta
+_TXD_CHAVES = ([f"disputa.pregao.{CHAVE_SETOR[s]}" for s in SETORES]
+               + [f"disputa.telegrama.{CHAVE_SETOR[s]}" for s in SETORES]
+               + [f"disputa.fechou.{f}.{t}" for f in ("disputada", "livre") for t in ("P", "M", "G")]
+               + [f"disputa.artigo.{CHAVE_SETOR[s]}.{p}" for s in SETORES for p in ("manchete", "texto")]
+               + ["disputa.tip.setor", "disputa.tip.rival"])
+TXD = {k: G(3200 + i) for i, k in enumerate(_TXD_CHAVES)}       # textos da disputa, GUID fixo
+TEXTO_TESTE_DISP = {s: G(3220 + i) for i, s in enumerate(SETORES)}   # só na versão rápida: avisa o setor sorteado
+# v1.2, ajuda: aviso de boas-vindas quando o Escritório fica pronto (gatilho novo: chega também a save antigo)
+T_BOAS_VINDAS, TX_BOAS_VINDAS = G(3300), G(3301)
 
 # gatilhos
 T_INICIO = {2: G(1200), 3: G(1201), 4: G(1202)}  # começa o ciclo pela marca de era, uma vez só (C_INICIO)
@@ -244,6 +271,8 @@ NUMEROS = {
     "efeito_produtividade": 5,         # % na indústria do setor durante a Euforia
     "efeito_satisfacao": -5,           # satisfação dos Investidores durante o Pânico
     "rival_acerto": {"facil": 55, "medio": 65, "dificil": 85},
+    # D39: acerto da oferta disputada, em % do aporte. Um setor disputado em três: −2 × 1/3 + 1 × 2/3 = 0 na média.
+    "disputa": {"disputada": -2, "livre": 1},
     "dur_faixas": (10, 20),            # minutos: abaixo de 10 curta, de 10 a 19 média, 20 ou mais longa
 }
 RAPIDO = {
@@ -950,7 +979,7 @@ def ciclo(n, rv):
 
     def entra_calmaria(sorteia=True):
         return ([a_duracao(n["dur_cal"]), a_destrava(F_CAL), a_trava(*OUTRO.values()), a_aviso(TX["aviso.calmaria"]),
-                 a_registra(ARM_CAL)] + ([a_destrava(PEDE_SORTEIO)] if sorteia else []))
+                 a_registra(ARM_CAL), a_destrava(PEDE_DISP)] + ([a_destrava(PEDE_SORTEIO)] if sorteia else []))
 
     def entra_euforia():
         vai_panico = [a_registra(ARM_EUF_P), a_destrava(PEDE_PAN)]
@@ -1054,6 +1083,81 @@ def textos_boatos():
     return {TXT_BOATO[(s, p)]: TEXTOS_BOATOS[f"boato.{CHAVE_SETOR[s]}.{p}"] for s in SETORES for p in ("manchete", "texto")}
 
 
+def disputa(n):
+    """Oferta disputada (D39). Só vale com rival de IA vivo na partida (HA_RIVAL, do contador C_RIVAIS de rivais.py).
+
+    1. Sorteio: cada entrada na Calmaria liga PEDE_DISP. R_DISP sorteia um setor disputado com chances iguais:
+       liga DISP[d] e LIVRE dos outros dois. Sem rival, o pedido espera; quando o último rival cai, as marcas
+       de disputa apagam e as ofertas deixam de ser acertadas.
+    2. Era 4: o pedido de aviso fica ligado até haver Pregão; aí anuncia o setor disputado do ciclo (antes de
+       abrir a oferta). O tooltip da Era 4 mostra o setor e os rivais vivos.
+    3. Abertura: T_ABRE detecta a oferta em andamento (rearmado junto com a detecção do fechamento) e pede a
+       foto da disputa. A resposta guarda DISP_OF ou LIVRE_OF; nas Eras 3 e 4 o telégrafo avisa a disputa.
+       Guardar na abertura faz o aviso do Pregão valer até o fechamento, mesmo que o ciclo vire no meio.
+    4. Fechamento: FECHOU_D liga junto com FECHOU; o acerto lê DISP_OF ou LIVRE_OF, paga e avisa à parte.
+       Sem foto (nenhum rival), FECHOU_D fica ligado até a próxima abertura, que o apaga antes de pedir a foto.
+    O artigo do jornal sai pelo rastreador de marca quando DISP[s] liga: na Era 2 é a única pista, e atrasada.
+    O Tesouro fica de fora (não tem fechamento).
+    """
+    pct = n["disputa"]
+    teste = lambda s: [a_aviso(TEXTO_TESTE_DISP[s])] if n["rapido"] else []   # noqa: E731
+    sorteia = lambda d: ([a_destrava(DISP[d], *(LIVRE[o] for o in outros(d)), PEDE_AVISO_DISP)]   # noqa: E731
+                         + teste(d))
+    out = (gatilho(T_HA_LIGA, "Imperial Exchange - contest: a rival is in the game",
+                   cond_contador(C_RIVAIS, "AtLeast", 1),
+                   acoes(a_destrava(HA_RIVAL), a_registra(T_HA_DESLIGA)))
+           + gatilho(T_HA_DESLIGA, "Imperial Exchange - contest: no rival left",
+                     cond_contador(C_RIVAIS, "AtMost", 0),
+                     acoes(a_trava(HA_RIVAL, *DISP.values(), *LIVRE.values()), a_registra(T_HA_LIGA)), auto=False)
+           + gatilho(R_DISP, "Imperial Exchange - contest: draw the contested sector", cond_marcas(PEDE_DISP, HA_RIVAL),
+                     acoes(a_trava(PEDE_DISP, *DISP.values(), *LIVRE.values()), sorteio3([sorteia(d) for d in SETORES])),
+                     repete=True))
+    for s in SETORES:
+        out += gatilho(R_AVISO_DISP[s], f"Imperial Exchange - contest: Trading Floor announces {CHAVE_SETOR[s]}",
+                       cond_marcas(PEDE_AVISO_DISP, DISP[s], ERA4),
+                       acoes(a_trava(PEDE_AVISO_DISP), a_aviso(TXD[f"disputa.pregao.{CHAVE_SETOR[s]}"])), repete=True)
+    k, a = G_GUARDA0, G_ACERTO0
+    for (s, t) in _OF9:
+        of, _, nome = OFERTAS[(s, t)]
+        pede, d_of, l_of, fechou = PEDE_OF[(s, t)], DISP_OF[(s, t)], LIVRE_OF[(s, t)], FECHOU_D[(s, t)]
+        out += gatilho(T_ABRE[(s, t)], f"Imperial Exchange - contest: {nome} opens", cond_oferta(of),
+                       acoes(a_trava(fechou, d_of, l_of), a_destrava(pede)))
+        respostas = [(f"{nome} opened uncontested", (pede, LIVRE[s]), [a_destrava(l_of)])]
+        respostas += [(f"{nome} opened contested (era {era})", (pede, DISP[s], MARCA_ERA[era]),
+                       [a_destrava(d_of)] + ([a_aviso(TXD[f"disputa.telegrama.{CHAVE_SETOR[s]}"])] if era >= 3 else []))
+                      for era in ERAS_DO_TAM[t]]
+        for i, (rotulo, marcas_, extra) in enumerate(respostas):
+            out += gatilho(G(k + i), f"Imperial Exchange - contest: {rotulo}", cond_marcas(*marcas_),
+                           acoes(a_trava(pede), *extra), repete=True)
+        k += 4
+        for i, (f, marca_of) in enumerate((("disputada", d_of), ("livre", l_of))):
+            valor = round(n["aporte"][t] * pct[f] / 100)
+            out += gatilho(G(a + i), f"Imperial Exchange - contest: {nome} closed {'contested' if f == 'disputada' else 'uncontested'}",
+                           cond_marcas(fechou, marca_of),
+                           acoes(a_trava(fechou, marca_of), a_soma(MOEDAS, valor),
+                                 a_aviso_fechamento(TXD[f"disputa.fechou.{f}.{t}"])), repete=True)
+        a += 2
+    assert k <= G_ACERTO0 and a <= 3200
+    return out
+
+
+def textos_disputa(n):
+    """Textos da disputa com GUID fixo; o acerto de fechamento leva o valor de cada tamanho."""
+    out = {}
+    for k, g in TXD.items():
+        partes = k.split(".")
+        if partes[1] == "fechou":
+            f, t = partes[2], partes[3]
+            out[g] = preenche(TEXTOS_DISPUTA[f"disputa.fechou.{f}"], VALOR=round(n["aporte"][t] * n["disputa"][f] / 100))
+        else:
+            out[g] = TEXTOS_DISPUTA[k]
+    if n["rapido"]:
+        out.update({g: {"en": f"Test build: contested sector drawn ({CHAVE_SETOR[s]}).",
+                        "pt": f"Versão de teste: setor disputado sorteado ({CHAVE_SETOR[s]})."}
+                    for s, g in TEXTO_TESTE_DISP.items()})
+    return out
+
+
 def previsao(n):
     """Duas previsões com a precisão da era do prédio (65, 85, 95%).
 
@@ -1105,6 +1209,8 @@ def fases_gatilhos(n):
     return (lib2 + lib3
             + gatilho(T_ERA2, "Imperial Exchange - era 2 (Brokerage Office built)",
                       cond_contador(BOLSA1, "AtLeast", 1, "ObjectBuilt"), acoes(a_destrava(ERA2)))
+            + gatilho(T_BOAS_VINDAS, "Imperial Exchange - welcome notice (Brokerage Office built)",
+                      cond_contador(BOLSA1, "AtLeast", 1, "ObjectBuilt"), acoes(a_aviso(TX_BOAS_VINDAS)))
             + gatilho(T_ERA3, "Imperial Exchange - era 3 (Telegraph Room built)",
                       cond_contador(BOLSA2, "AtLeast", 1, "ObjectBuilt"),
                       acoes(a_trava(ERA2), a_destrava(ERA3), a_aviso(TX["aviso.era3"])))
@@ -1131,9 +1237,10 @@ def fechamento(n):
             d += 2
             out += (gatilho(t_of, f"Imperial Exchange - {nome} closes", cond_oferta(of),
                             depois=(cond_tempo(n["duracao_s"]),
-                                    acoes(a_destrava(fechou), a_registra(t_re))))
+                                    acoes(a_destrava(fechou, FECHOU_D[(s, t)]), a_trava(PEDE_OF[(s, t)]),
+                                          a_registra(t_re))))
                     + gatilho(t_re, f"Imperial Exchange - re-arm {nome} closing", cond_tempo(5),
-                              acoes(a_registra(t_of)), auto=False))
+                              acoes(a_registra(t_of), a_registra(T_ABRE[(s, t)])), auto=False))
             casos = [(f"in the boom (era {era}, {rec} revenue)", (EUF[s], MARCA_ERA[era], REC[rec]),
                       ajuste(n, t, rec, era), f"euforia.e{era}.{rec}") for rec in RECEITAS for era in ERAS_DO_TAM[t]]
             casos += [(f"in the panic ({rec} revenue)", (PAN[s], REC[rec]), ajuste(n, t, rec), f"panico.{rec}")
@@ -1222,8 +1329,16 @@ def texto_de(tx):
     return f"[AssetData({tx}) Text]"
 
 
-def infotip(n):
-    """Bloco do Escritório no tooltip do menu de construção (sonda C: ModOp no InfoTip 25000020)."""
+def infotip(n, rv=None):
+    """Bloco do Escritório no tooltip do menu de construção (sonda C: ModOp no InfoTip 25000020).
+    Na Era 4, com rival vivo, também o setor disputado do ciclo e os rivais na partida (D39)."""
+    presenca = (rv or {}).get("presenca", [])
+    disputa_ = grupo(se_marca(HA_RIVAL),
+                     "".join(linha(TXD["disputa.tip.setor"], texto_de(CATEGORIA[(s, 2)]), se_marca(DISP[s]), CATEGORIA[(s, 2)])
+                             for s in SETORES)
+                     + "".join(linha(TXD["disputa.tip.rival"], f"[AssetData({perfil}) Text]", se_marca(p), perfil)
+                               for p, perfil in presenca))
+
     def bloco_era(era):
         conf = f"{n['precisao_era'][era]}%"
         tempo = EXPR["{FAIXA}"] if era == 3 else EXPR["{MIN}"] + " min"
@@ -1237,6 +1352,7 @@ def infotip(n):
                      + linha(TX["tip.previsao"], texto_de(TX["fase.panico"]), se_marca(PREV_PAN), ICONE_TIP["previsao"])
                      + linha(TX["tip.previsao"], texto_de(TX["fase.calmaria"]), se_marca(PREV_CAL), ICONE_TIP["previsao"])
                      + linha(TX["tip.confianca"], conf, se_marca(F_EUF), ICONE_TIP["confianca"])
+                     + (disputa_ if era == 4 else "")
                      + linha(TX["tip.acoes_recebe"], "[Money ShareIncome]", icone=ICONE_TIP["acoes_recebe"])
                      + linha(TX["tip.acoes_paga"], "[Money ShareLoosings]", icone=ICONE_TIP["acoes_paga"]))
     linhas = (
@@ -1282,6 +1398,11 @@ def monta(n, rv):
     if n["rapido"]:
         textos += "".join(texto_asset(g, "Imperial Exchange - text (test) revenue setting") for g in TEXTO_TESTE)
         textos += "".join(texto_asset(g, f"Imperial Exchange - text (test) rumour {s}") for s, g in TEXTO_TESTE_BOATO.items())
+        textos += "".join(texto_asset(g, f"Imperial Exchange - text (test) contested {s}") for s, g in TEXTO_TESTE_DISP.items())
+    textos += "".join(texto_asset(g, f"Imperial Exchange - text {k}",
+                                  ICONE_MOEDAS if k.startswith("disputa.fechou") else None) for k, g in TXD.items()
+                      if not k.startswith("disputa.artigo"))
+    textos += texto_asset(TX_BOAS_VINDAS, "Imperial Exchange - text ajuda.boas_vindas")
     nomes_marcas = [
         (F_CAL, "phase Calm"), (F_EUF, "phase Boom"), (F_PAN, "phase Panic"),
         (PREV_CAL, "forecast announced: Calm"), (PREV_PAN, "forecast announced: Panic"),
@@ -1298,6 +1419,14 @@ def monta(n, rv):
     nomes_marcas += [(BOATO[s], f"era 1 rumour: {CHAVE_SETOR[s]}") for s in SETORES]
     nomes_marcas += [(BOATOS_ON, "era 1 rumours on"), (SEM_BOATO, "no era 1 rumour yet"),
                      (PEDE_PRIMEIRO, "request: first boom sector"), (PEDE_BOATO, "request: era 1 rumour draw")]
+    nomes_marcas += [(HA_RIVAL, "contest: a rival is in the game"), (PEDE_DISP, "request: draw the contested sector"),
+                     (PEDE_AVISO_DISP, "request: Trading Floor announces the contest")]
+    nomes_marcas += [(DISP[s], f"contested sector: {CHAVE_SETOR[s]}") for s in SETORES]
+    nomes_marcas += [(LIVRE[s], f"uncontested sector: {CHAVE_SETOR[s]}") for s in SETORES]
+    for st in _OF9:
+        o = OFERTAS[st][2]
+        nomes_marcas += [(PEDE_OF[st], f"request: contest snapshot of {o}"), (DISP_OF[st], f"{o} opened contested"),
+                         (LIVRE_OF[st], f"{o} opened uncontested"), (FECHOU_D[st], f"{o} just closed (contest)")]
     marcas = "".join(marca(g, f"Imperial Exchange - {nome}") for g, nome in nomes_marcas)
     ofertas = (setores() + "".join(oferta(n, s, t) for (s, t) in OFERTAS)
                + "".join(premio(g, v) for t in TAMANHOS for g, v in zip(PREMIOS[t], n["retornos"][t]))
@@ -1313,6 +1442,11 @@ def monta(n, rv):
                    + artigo(ART_BOATO[s], f"Imperial Exchange - article: era 1 rumour ({c})", None, IMAGEM_EUF[s],
                             textos=(TXT_BOATO[(s, "manchete")], TXT_BOATO[(s, "texto")])))
     jornal += "".join(texto_asset(g, f"Imperial Exchange - text era 1 rumour {s} {p}") for (s, p), g in TXT_BOATO.items())
+    for s in SETORES:
+        c = CHAVE_SETOR[s]
+        jornal += artigo(ART_DISP[s], f"Imperial Exchange - article: contested {c}", None, IMAGEM_EUF[s],
+                         textos=(TXD[f"disputa.artigo.{c}.manchete"], TXD[f"disputa.artigo.{c}.texto"]))
+    jornal += "".join(texto_asset(g, f"Imperial Exchange - text {k}") for k, g in TXD.items() if k.startswith("disputa.artigo"))
     menus = [MENU_FAZENDEIROS] if n["rapido"] else [MENU_ARTESAOS]
     menu_ops = "".join(
         f'\n  <ModOp Type="add" GUID="{m}" Path="/Values/ConstructionCategory/BuildingList">'
@@ -1321,11 +1455,11 @@ def monta(n, rv):
     rastreador = "".join(
         f"\n    <Item><UnlockAsset>{f}</UnlockAsset><Article>{a}</Article></Item>"
         for f, a in [(F_CAL, ART_CAL)] + [(EUF[s], ART_EUF[s]) for s in SETORES] + [(PAN[s], ART_PAN[s]) for s in SETORES]
-        + [(BOATO[s], ART_BOATO[s]) for s in SETORES]
+        + [(BOATO[s], ART_BOATO[s]) for s in SETORES] + [(DISP[s], ART_DISP[s]) for s in SETORES]
     )
     contadores = "".join(contador(g, f"Imperial Exchange - {nome}") for g, nome in (
         (C_MIN, "minutes left in the market phase"), (C_FASE, "market phase and sector (1-9)"),
-        (C_INICIO, "market cycle started")))
+        (C_INICIO, "market cycle started"), (C_RIVAIS, "rivals in the game (contest)")))
     return f"""<ModOps>
   <!-- Imperial Exchange (Bolsa do Império) {VERSAO}{' RAPIDO (teste)' if n['rapido'] else ''}: gerado por mod/tools/gera_mod.py. Não editar à mão. -->
   <ModOp Type="addNextSibling" GUID="{MOEDAS}">{contadores}
@@ -1334,7 +1468,7 @@ def monta(n, rv):
   </ModOp>
   <ModOp Type="addNextSibling" GUID="{CATEGORIA_FEIRA}">{ofertas}{marcas}{textos}{jornal}{mapas(n)}{buffs(n)}{rv.get('assets', '')}
   </ModOp>
-  <ModOp Type="addNextSibling" GUID="{GATILHO_VANILLA}">{ciclo(n, rv)}{boatos(n)}{previsao(n)}{fases_gatilhos(n)}{fechamento(n)}{rv.get('gatilhos', '')}
+  <ModOp Type="addNextSibling" GUID="{GATILHO_VANILLA}">{ciclo(n, rv)}{boatos(n)}{previsao(n)}{fases_gatilhos(n)}{fechamento(n)}{disputa(n)}{rv.get('gatilhos', '')}
   </ModOp>{menu_ops}
   <ModOp Type="add" GUID="{RASTREADOR_MARCA}" Path="/Values/UnlockNewsTracker/UnlockNews">{rastreador}
   </ModOp>{jornal_rapido(n)}
@@ -1394,10 +1528,11 @@ def main():
     extras = {**rv.get("textos", {}), **textos_chegada(), **textos_boatos(), **(TEXTO_TESTE if args.rapido else {}),
               **({g: {"en": f"Test build: era 1 rumour published ({CHAVE_SETOR[s]}).",
                       "pt": f"Versão de teste: boato da Era 1 publicado ({CHAVE_SETOR[s]})."}
-                  for s, g in TEXTO_TESTE_BOATO.items()} if args.rapido else {})}
+                  for s, g in TEXTO_TESTE_BOATO.items()} if args.rapido else {}),
+              **textos_disputa(n), TX_BOAS_VINDAS: TEXTOS_AJUDA['ajuda.boas_vindas']}
     grava(os.path.join(raiz, "data/config/export/main/asset/assets.xml"), assets)
     grava(os.path.join(raiz, "data/config/gui/texts_english.xml"), xml_textos_add(textos_por_guid(n, "en", extras)))
-    grava(os.path.join(raiz, "data/infotips/export.bin.xml"), infotip(n))
+    grava(os.path.join(raiz, "data/infotips/export.bin.xml"), infotip(n, rv))
     # artes (arte.py) e modelo da Bourse (D18/D23): copiados como estão. A pasta das artes é refeita
     # para não levar arte que saiu de uso.
     pasta_artes = os.path.join(raiz, os.path.dirname(ART))

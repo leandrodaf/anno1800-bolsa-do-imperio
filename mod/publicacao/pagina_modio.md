@@ -44,6 +44,7 @@ Imperial Exchange adds a new layer of play on top of your economy: **one buildin
 ### 📰 Headlines and market news
 - Bulletin notices, **newspaper articles with engraved illustrations** and a **special edition** when a Panic breaks out.
 - **AI rivals comment** on Booms and Panics. This is text only: their money is not affected.
+- **Contested offers:** each cycle, rival houses crowd into one sector. An offer opened there pays **2% of the stake less**; elsewhere, **1% more**. You only learn it from the newspaper at the Brokerage Office, by telegram once your offer is open at the Telegraph Room, and before you open at the Trading Floor. No AI rivals in the game, no contest.
 - A **construction-menu tooltip** shows the phase, time left, next-phase forecast, its confidence and your island share dividends.
 
 ### ⚖️ Difficulty that follows your game
@@ -63,6 +64,13 @@ Imperial Exchange adds a new layer of play on top of your economy: **one buildin
 8. **Spread your capital.** Only the sector in a Boom or Panic is affected.
 
 ---
+
+## ✦ COMMON QUESTIONS
+
+- **Where is the Commercial Bulletin?** Its notices are the side notifications. They stay in your notification list (the bell), so you can read them again. Hover the exchange in the construction menu to see the market phase, time left and forecast. Each phase change also gets an article in the regular newspaper (Archives tab).
+- **Do I need a gold dome to open offers?** No. You can open offers at every stage. The dome turns gold only on the Trading Floor, while an offer is open.
+- **The goods never arrive.** They are optional. Carts take them from the island's own warehouses during the 5-minute preparation, so keep the exchange close to a warehouse and connected by road. If they don't arrive in time, the offer still runs with a lower return. Version 1.1.1 fixed a bug that could stop the preparation.
+- **Do Treasury Bonds stay as bonds?** No. They are a 30-minute offer like the others: you collect the stake plus 4% in coins at the building.
 
 ## ✦ REQUIREMENTS & COMPATIBILITY
 
@@ -137,6 +145,7 @@ A Bolsa do Império acrescenta uma nova camada de jogo à sua economia: **um pr�
 ### 📰 Manchetes e notícias do mercado
 - Avisos do Boletim, **artigos de jornal com gravuras** e uma **edição especial** quando estoura um Pânico.
 - **Os rivais de IA comentam** cada Euforia e cada Pânico. É só texto: o dinheiro deles não muda.
+- **Ofertas disputadas:** a cada ciclo, as casas rivais se amontoam num setor. Oferta aberta ali paga **2% do aporte a menos**; nos outros, **1% a mais**. No Escritório você só descobre pelo jornal; na Sala do Telégrafo, por telegrama depois de abrir a oferta; no Pregão, antes de abrir. Sem rivais de IA na partida, não há disputa.
 - Uma **dica no menu de construção** mostra a fase, o tempo restante, a previsão da próxima fase, a confiança dela e os dividendos de ações de ilhas.
 
 ### ⚖️ Dificuldade que segue a sua partida
@@ -152,6 +161,13 @@ A Bolsa do Império acrescenta uma nova camada de jogo à sua economia: **um pr�
 6. **Guarde uma parte** nos Títulos do Tesouro.
 7. **Melhore o prédio** com a ferramenta Melhorar (ou a tecla **U**). Cada fase libera ofertas maiores e previsões melhores.
 8. **Espalhe o capital.** Só o setor em Euforia ou Pânico é afetado.
+
+## ✦ PERGUNTAS COMUNS
+
+- **Onde fica o Boletim Comercial?** Os avisos dele são as notificações laterais. Eles ficam na sua lista de notificações (o sino), para ler de novo. Passe o mouse sobre a Bolsa no menu de construção para ver a fase do mercado, o tempo restante e a previsão. Cada virada de fase também sai num artigo do jornal normal (aba Arquivos).
+- **Preciso da cúpula dourada para abrir ofertas?** Não. Dá para abrir ofertas em todas as fases. A cúpula só fica dourada no Pregão, enquanto há uma oferta aberta.
+- **As mercadorias não chegam.** Elas são opcionais. Carroças as levam dos armazéns da própria ilha durante os 5 minutos de preparação, então deixe a Bolsa perto de um armazém e ligada por estrada. Se não chegarem a tempo, a oferta roda com retorno menor. A versão 1.1.1 corrigiu um defeito que podia parar a preparação.
+- **Os Títulos do Tesouro ficam guardados como títulos?** Não. São uma oferta de 30 minutos como as outras: você retira o aporte mais 4% em moedas no prédio.
 
 ## ✦ REQUISITOS E COMPATIBILIDADE
 

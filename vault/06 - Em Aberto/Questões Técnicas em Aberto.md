@@ -281,7 +281,9 @@ Em 18/12/2026, um jogador (etsubmariner13) contou que, com o Escritório de Corr
 
 **Correção (D40):** a versão normal passa a usar a passagem da versão rápida, sem obra: a fase seguinte libera na era certa e a melhoria leva 5 minutos, sem material. Nenhum GUID muda.
 
-**Teste pendente:** versão normal numa partida avançada, com as três fases liberadas: oferta com mercadorias no Escritório, melhoria para a Sala do Telégrafo e para o Pregão, e um save da 1.1.0 com a Bolsa construída.
+**Teste de 18/12/2026 (parcial):** com um build de teste de preparação de 300 s, sem obra, a carroça entregou madeira na Bolsa em cerca de 80 s. O rótulo "Construção pausada" aparece sobre o prédio também sem obra: é o rótulo normal do jogo para uma fase com melhoria ainda não iniciada, não um defeito. Sem estrada até o armazém, o rótulo vira "Nenhum armazém ao alcance". A obra antiga não foi testada (pede vigas, janelas e 200 Artesãos).
+
+**Ainda pendente:** versão normal numa partida avançada, com as três fases liberadas: oferta com mercadorias no Escritório, melhoria para a Sala do Telégrafo e para o Pregão, e um save da 1.1.0 com a Bolsa construída.
 
 ## Novas questões
 - **Fase compartilhada entre jogadores rivais:** existe algum escopo de flag global à partida (`Locked/Scope` = `MetaGame`)? Não verificado.

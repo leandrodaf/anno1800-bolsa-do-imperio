@@ -53,6 +53,8 @@ A escrever para a v1 ⚠️:
 - o que fazer com um rival derrotado (ver "Novas questões" em [[Questões Técnicas em Aberto]]).
 
 ### Camada 2: oferta disputada (depois da v1, decidida)
+> 🛠️ **Montada para a v1.2 (D39, 18/12/2026), ainda sem teste no jogo.** O desenho final simplificou o abaixo: com rival vivo, **sempre um setor disputado por ciclo**, com chances iguais; −2% e +1% do aporte (média zero). Detalhes em [[Plano da v1.2]].
+
 > ✅ **Decisão D21 (2026-12-17):** a competição vem pelas ofertas do jogador, não pelo caixa da IA.
 
 - A cada ciclo, um sorteio marca **um setor como disputado**. A chance cresce com o número e o nível dos rivais na partida.

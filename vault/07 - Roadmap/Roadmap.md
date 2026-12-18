@@ -70,6 +70,6 @@ Pacotes e testes → [[Plano da v0.3]]. Testada na versão rápida em 17/12/2026
 ## Depois da v1
 - [x] **v1.1 (publicada em 18/12/2026):** Boatos da Era 1 (D38) e efeito leve verificado → [[Plano da v1.1]]
 - ⏸️ Multiplayer e co-op: despriorizados em 2026-12-17, a pedido do Leandro. Sem trabalho nem teste até segunda ordem → [[Registro de Decisões]]
-- [ ] Oferta disputada pelos rivais (decisão D21) → [[Rivais na Bolsa]]
+- [ ] **v1.2 (montada, aguarda teste):** oferta disputada pelos rivais (D21, D39) → [[Plano da v1.2]]
 - [ ] Setores de Energia e Navegação; variantes de DLC
 - [ ] [[Empreendimentos#Extra futuro: expedições|Empreendimentos via expedições]]

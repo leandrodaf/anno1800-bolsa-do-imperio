@@ -45,6 +45,14 @@ Ordem dos rivais (i = 0..10): Jorgensen, Qing, Wibblesock, Smith, O'Mara, Gaspar
 Mercier, Graves, Silva, Hunt.
 
 Total: 33 marcas, 44 gatilhos, 44 textos (com os 44 assets de texto, 121 assets).
+
+Contagem para a oferta disputada (v1.2, D39)
+--------------------------------------------
+CONTA_i (G(3070)-G(3080), automático) espera a marca P_i e soma 1 em h.C_RIVAIS; registra DESCONTA_i
+(G(3085)-G(3095)), que tira 1 quando o rival é derrotado. São gatilhos novos, separados de PRES_i: num
+save da v1.1, PRES_i já disparou, mas P_i continua ligada e CONTA_i dispara no primeiro carregamento.
+Rival já derrotado num save antigo: P_i está travada e ele nunca entra na conta. "presenca" devolve
+(P_i, perfil) para o tooltip da Era 4 listar os rivais na disputa.
 """
 
 # chave, ParticipantID (enum do jogo), perfil (GUID do asset Profile), nível do modelo de IA
@@ -67,6 +75,7 @@ ACERTO_PADRAO = {"facil": 55, "medio": 65, "dificil": 85}
 # blocos de GUID (número passado a h.G): início de cada bloco de 11
 B_P, B_RE, B_RP = 500, 520, 540
 B_PRES, B_FALA_E, B_FALA_P, B_DERROTA = 560, 580, 600, 620
+B_CONTA, B_DESCONTA = 3070, 3085
 FRASES = ("euforia_bem", "euforia_mal", "panico_bem", "panico_mal")
 B_TXT = {"euforia_bem": 700, "euforia_mal": 720, "panico_bem": 740, "panico_mal": 760}
 
@@ -127,6 +136,8 @@ def gera(h, n):
     T_FALA_E = [G(B_FALA_E + i) for i in range(NR)]
     T_FALA_P = [G(B_FALA_P + i) for i in range(NR)]
     T_DERROTA = [G(B_DERROTA + i) for i in range(NR)]
+    T_CONTA = [G(B_CONTA + i) for i in range(NR)]
+    T_DESCONTA = [G(B_DESCONTA + i) for i in range(NR)]
     TXT = {f: [G(B_TXT[f] + i) for i in range(NR)] for f in FRASES}
 
     textos, assets, gatilhos = {}, "", ""
@@ -155,6 +166,11 @@ def gera(h, n):
                         h.acoes(h.a_trava(RP[i]), h.a_sorteio(chance, [h.a_aviso(TXT["panico_bem"][i])],
                                                                 [h.a_aviso(TXT["panico_mal"][i])])),
                         repete=True)
+            + h.gatilho(T_CONTA[i], f"Imperial Exchange - rival {k} counts for the contest", h.cond_marcas(P[i]),
+                        h.acoes(h.a_soma(h.C_RIVAIS, 1), h.a_registra(T_DESCONTA[i])))
+            + h.gatilho(T_DESCONTA[i], f"Imperial Exchange - rival {k} leaves the contest (defeated)",
+                        h.cond_contador(perfil, "AtLeast", 1, "ParticipantDefeated"),
+                        h.acoes(h.a_soma(h.C_RIVAIS, -1)), auto=False)
         )
 
     # trava em bloco antes do sorteio: o pedido de um rival ausente não sobrevive à virada seguinte
@@ -166,4 +182,5 @@ def gera(h, n):
         "textos": textos,
         "virada_euforia": virada_euforia,
         "virada_panico": virada_panico,
+        "presenca": [(P[i], perfil) for i, (_, _, perfil, _) in enumerate(RIVAIS)],
     }

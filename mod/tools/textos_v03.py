@@ -873,3 +873,80 @@ TEXTOS_BOATOS = {
         "pt": 'Nas tavernas do cais só se fala nisso: as plantações do Novo Mundo vão enriquecer quem chegar primeiro. Se é verdade, ninguém sabe.',
     },
 }
+
+# v1.2: oferta disputada (D39). Fora de TEXTOS, com GUID fixo (gera_mod.py), para não mudar os GUIDs dos textos soltos.
+# {VALOR}: ajuste em moedas, preenchido por tamanho de oferta.
+TEXTOS_DISPUTA = {
+    'disputa.pregao.ferrovias': {
+        "en": 'The Trading Floor board shows rival houses pouring money into railways this cycle. Offers there will pay a little less; offers elsewhere, a little more.',
+        "pt": 'O quadro do Pregão mostra as casas rivais despejando dinheiro nas ferrovias neste ciclo. Ofertas ali vão pagar um pouco menos; nos outros setores, um pouco mais.',
+    },
+    'disputa.pregao.mineracao': {
+        "en": 'The Trading Floor board shows rival houses pouring money into mining this cycle. Offers there will pay a little less; offers elsewhere, a little more.',
+        "pt": 'O quadro do Pregão mostra as casas rivais despejando dinheiro na mineração neste ciclo. Ofertas ali vão pagar um pouco menos; nos outros setores, um pouco mais.',
+    },
+    'disputa.pregao.plantacoes': {
+        "en": 'The Trading Floor board shows rival houses pouring money into plantations this cycle. Offers there will pay a little less; offers elsewhere, a little more.',
+        "pt": 'O quadro do Pregão mostra as casas rivais despejando dinheiro nas plantações neste ciclo. Ofertas ali vão pagar um pouco menos; nos outros setores, um pouco mais.',
+    },
+    'disputa.telegrama.ferrovias': {
+        "en": 'Telegram: rival houses have bought into railways as well. Mr. Whitcombe expects a thinner dividend on your offer.',
+        "pt": 'Telegrama: as casas rivais também entraram nas ferrovias. O Sr. Whitcombe espera um dividendo mais magro na sua oferta.',
+    },
+    'disputa.telegrama.mineracao': {
+        "en": 'Telegram: rival houses have bought into mining as well. Mr. Whitcombe expects a thinner dividend on your offer.',
+        "pt": 'Telegrama: as casas rivais também entraram na mineração. O Sr. Whitcombe espera um dividendo mais magro na sua oferta.',
+    },
+    'disputa.telegrama.plantacoes': {
+        "en": 'Telegram: rival houses have bought into plantations as well. Mr. Whitcombe expects a thinner dividend on your offer.',
+        "pt": 'Telegrama: as casas rivais também entraram nas plantações. O Sr. Whitcombe espera um dividendo mais magro na sua oferta.',
+    },
+    'disputa.fechou.disputada': {
+        "en": 'Contested offer: rival houses crowded into the same sector, and your dividend came in {VALOR} coins short.',
+        "pt": 'Oferta disputada: as casas rivais se amontoaram no mesmo setor, e o seu dividendo veio {VALOR} moedas menor.',
+    },
+    'disputa.fechou.livre': {
+        "en": 'Uncontested offer: no rival bid against you, and Mr. Whitcombe secured {VALOR} extra coins.',
+        "pt": 'Oferta sem disputa: nenhum rival concorreu com você, e o Sr. Whitcombe garantiu {VALOR} moedas a mais.',
+    },
+    'disputa.artigo.ferrovias.manchete': {
+        "en": 'Magnates come to blows over the railways',
+        "pt": 'Magnatas brigam pelas ferrovias',
+    },
+    'disputa.artigo.ferrovias.texto': {
+        "en": 'Rival trading houses are bidding against one another for every new line. Brokers warn that so many hands in one pot leave thin pickings for latecomers.',
+        "pt": 'Casas de comércio rivais disputam cada linha nova. Os corretores avisam que tantas mãos na mesma panela deixam pouco para quem chega depois.',
+    },
+    'disputa.artigo.mineracao.manchete': {
+        "en": 'Rival capital rushes the mines',
+        "pt": 'Corrida de capital rival às minas',
+    },
+    'disputa.artigo.mineracao.texto': {
+        "en": 'Rival houses are buying up every claim and colliery on the market. The Brokerage Office reports that mining dividends will be shared among many hands.',
+        "pt": 'As casas rivais compram toda concessão e carvoaria à venda. O Escritório de Corretagem avisa que os dividendos da mineração serão divididos entre muitas mãos.',
+    },
+    'disputa.artigo.plantacoes.manchete': {
+        "en": 'Planters besieged by rival capital',
+        "pt": 'Capital rival cerca as plantações',
+    },
+    'disputa.artigo.plantacoes.texto': {
+        "en": 'Coffee, rubber and cocoa estates are changing hands at a feverish pace as rival houses pile in. Mr. Whitcombe advises looking elsewhere for a quieter return.',
+        "pt": 'Fazendas de café, borracha e cacau trocam de dono num ritmo febril com a chegada das casas rivais. O Sr. Whitcombe aconselha procurar um retorno mais tranquilo em outro lugar.',
+    },
+    'disputa.tip.setor': {
+        "en": 'Contested sector',
+        "pt": 'Setor disputado',
+    },
+    'disputa.tip.rival': {
+        "en": 'Rival in the contest',
+        "pt": 'Rival na disputa',
+    },
+}
+
+# v1.2: ajuda para quem acabou de abrir a Bolsa (dúvidas de jogador no mod.io, 18/12/2026). GUID fixo, no bloco 3300.
+TEXTOS_AJUDA = {
+    'ajuda.boas_vindas': {
+        "en": 'Your Brokerage Office is open. Select it and click Open Offers to stake coins on a sector. The listed goods are optional: carts bring them from the island\'s warehouses and raise your return. About 30 minutes later, collect your return at the building. Bulletin notices like this one stay in your notification list, and hovering the exchange in the construction menu shows the market phase and the forecast.',
+        "pt": 'Seu Escritório de Corretagem está aberto. Selecione o prédio e clique em Abrir ofertas para aplicar moedas num setor. As mercadorias pedidas são opcionais: carroças as trazem dos armazéns da ilha e aumentam o retorno. Uns 30 minutos depois, retire o retorno no prédio. Avisos do Boletim como este ficam na sua lista de notificações, e passar o mouse sobre a Bolsa no menu de construção mostra a fase do mercado e a previsão.',
+    },
+}
