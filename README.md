@@ -6,7 +6,7 @@ A stock exchange for Anno 1800. It grows from scaffolding to a golden-domed Trad
 
 *Uma bolsa de valores para o Anno 1800. Ela cresce dos andaimes até o Pregão de cúpula dourada. Você lê as previsões, investe em ferrovias, minas e plantações, aproveita as Euforias, sobrevive aos Pânicos e ganha seis especialistas novos. Para um jogador, sem DLC.*
 
-- **Version / Versão:** 1.0.0
+- **Version / Versão:** 1.0.0 · [Releases](https://github.com/leandrodaf/anno1800-bolsa-do-imperio/releases) · [mod.io](https://mod.io/g/anno-1800/m/imperial-exchange)
 - **Author / Autor:** leandrodaf
 - **Credits and rights / Créditos e direitos:** [CREDITOS.md](CREDITOS.md)
 - **Mod page text / Texto da página do mod:** [mod/publicacao/pagina_modio.md](mod/publicacao/pagina_modio.md)
@@ -24,10 +24,13 @@ A stock exchange for Anno 1800. It grows from scaffolding to a golden-domed Trad
 ```bash
 python3 mod/tools/arte.py        # art sources -> DDS
 python3 mod/tools/gera_mod.py    # writes mod/build/
+python3 mod/tools/empacota.py    # checks the build, writes mod/dist/Imperial_Exchange_v<version>.zip
 python3 mod/tools/vitrine.py     # cover and gallery for mod.io
 ```
 
-Not versioned, because they are generated or raw: `mod/arte/dds/` (run `arte.py`), `mod/build/`, `mod/build-rapido/`, the release zip and the raw game screenshots behind the gallery (`mod/publicacao/capturas/`, needed only to re-run `vitrine.py`). / Não entram no git, por serem gerados ou brutos: as DDS (rode o `arte.py`), os builds, o zip e as capturas cruas da galeria (só necessárias para rodar o `vitrine.py` de novo).
+Needs Python 3.12 and Pillow (`pip install pillow`). The GitHub Action [build.yml](.github/workflows/build.yml) runs the same steps on every change, and a `v*` tag publishes the zip as a GitHub release. / O GitHub Action faz o mesmo a cada mudança; uma tag `v*` publica o zip como release.
+
+Not versioned, because they are generated or raw: `mod/arte/dds/` (run `arte.py`), `mod/build/`, `mod/build-rapido/`, the release zip (`mod/dist/`) and the raw game screenshots behind the gallery (`mod/publicacao/capturas/`, needed only to re-run `vitrine.py`). / Não entram no git, por serem gerados ou brutos: as DDS (rode o `arte.py`), os builds, o zip e as capturas cruas da galeria (só necessárias para rodar o `vitrine.py` de novo).
 
 ## Note / Aviso
 

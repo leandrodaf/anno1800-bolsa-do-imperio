@@ -11,7 +11,7 @@ Tudo nesta pasta (`mod/publicacao/`). Ordem do formulário do mod.io (Anno 1800 
 | Descrição | `pagina_modio.html` (colar no modo código/HTML do editor) ou o texto de `pagina_modio.md` |
 | Tags | ver `tags_modio.txt` (Gameplay; Economy e Buildings se existirem) |
 | Galeria (Media → Images) | `galeria/01_trading_floor.jpg` … `10_headlines.jpg`, nessa ordem |
-| Arquivo | `Imperial_Exchange_v1.0.0.zip` (29 MB, build normal, igual ao instalado) |
+| Arquivo | `mod/dist/Imperial_Exchange_v1.0.0.zip` (27 MB, de `python3 mod/tools/empacota.py`, igual ao da release do GitHub) |
 | Versão do arquivo | `1.0.0` |
 | Changelog | `First public release: three-stage exchange, market cycle, nine ventures, Treasury Bonds, six specialists, newspaper and Bulletin.` |
 | Metadata / DLC | nenhum DLC exigido |
@@ -19,7 +19,6 @@ Tudo nesta pasta (`mod/publicacao/`). Ordem do formulário do mod.io (Anno 1800 
 
 ## O que só você pode fazer
 - Entrar na conta do mod.io no Chrome (eu não digito senha).
-- Anexar o zip: a ferramenta do navegador só envia até 10 MB, e o zip tem 29 MB.
 - Apertar o botão de criar/publicar.
 
 ## Depois de publicar

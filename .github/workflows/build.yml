@@ -1,0 +1,89 @@
+name: Build
+
+# Gera o mod a partir das fontes e monta o zip de lançamento.
+# Em push e pull request: só confere e guarda o zip como artefato.
+# Em tag v* (por exemplo v1.0.0): cria a release do GitHub com o zip anexado.
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths:
+      - "mod/tools/**"
+      - "mod/arte/**"
+      - ".github/workflows/build.yml"
+  pull_request:
+    paths:
+      - "mod/tools/**"
+      - "mod/arte/**"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dependências
+        run: python -m pip install --disable-pip-version-check "pillow==12.2.0"
+
+      - name: Artes (PNG -> DDS)
+        run: python mod/tools/arte.py
+
+      - name: Mod (build normal)
+        run: python mod/tools/gera_mod.py
+
+      - name: Conferir e empacotar
+        id: pacote
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            python mod/tools/empacota.py --versao "${GITHUB_REF_NAME#v}" | tee saida.txt
+          else
+            python mod/tools/empacota.py | tee saida.txt
+          fi
+          echo "zip=$(tail -n 1 saida.txt)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-exchange
+          path: ${{ steps.pacote.outputs.zip }}
+          if-no-files-found: error
+          retention-days: 30
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-exchange
+          path: dist
+
+      - name: Criar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notas="mod/publicacao/notas/${GITHUB_REF_NAME}.md"
+          [ -f "$notas" ] || notas=/dev/null
+          gh release create "$GITHUB_REF_NAME" dist/*.zip \
+            --title "Imperial Exchange ${GITHUB_REF_NAME}" \
+            --notes-file "$notas" \
+            --verify-tag

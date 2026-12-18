@@ -17,3 +17,6 @@ sondas/backup-saves-*/
 
 __pycache__/
 *.pyc
+
+# Zip de lançamento (python3 mod/tools/empacota.py)
+mod/dist/
