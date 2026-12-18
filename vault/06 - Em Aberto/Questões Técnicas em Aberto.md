@@ -270,6 +270,19 @@ Testado em 17/12/2026 com a versão rápida, na partida "Sonda Bolsa 6", que vin
 
 **Observado:** as notificações da v0.2 guardadas no save aparecem em branco na lista, porque os textos mudaram de GUID. As novas aparecem com texto.
 
+## Relato do mod.io: ofertas paradas na versão normal (1.1.1)
+Em 18/12/2026, um jogador (etsubmariner13) contou que, com o Escritório de Corretagem, apareceu "Construction was paused" e as mercadorias de uma oferta nunca saíram dos armazéns, mesmo com três por perto. A partida dele já tinha passado dos Investidores.
+
+**Hipótese (não confirmada no jogo):**
+- Até a 1.1.0, as fases 1 e 2 da versão normal declaravam a obra da fase seguinte: insumos (`FactoryInputs`) e uma manutenção de 200 Artesãos ou Engenheiros, com desligamento abaixo de 40%.
+- No jogo base, nenhuma fase de monumento tem obra e eventos juntos. Na Feira Mundial, as exposições só existem na fase pronta, sem insumos nem manutenção.
+- O jogo tem os textos "Construction paused" (163011) e "The World's Fair is on hold or shut down, and preparations for the event cannot proceed" (9863). Com o prédio pausado ou desligado, a preparação da oferta para.
+- Todos os testes usaram a versão rápida, que não tem obra (`obra_1_2` e `obra_2_3` = None). A versão normal nunca foi testada no jogo.
+
+**Correção (D40):** a versão normal passa a usar a passagem da versão rápida, sem obra: a fase seguinte libera na era certa e a melhoria leva 5 minutos, sem material. Nenhum GUID muda.
+
+**Teste pendente:** versão normal numa partida avançada, com as três fases liberadas: oferta com mercadorias no Escritório, melhoria para a Sala do Telégrafo e para o Pregão, e um save da 1.1.0 com a Bolsa construída.
+
 ## Novas questões
 - **Fase compartilhada entre jogadores rivais:** existe algum escopo de flag global à partida (`Locked/Scope` = `MetaGame`)? Não verificado.
 - **Aviso de rival comprando fatias** ([[Era 4 - Pregão]]): existe o contador `ShareTraded`, sem exemplo de uso.

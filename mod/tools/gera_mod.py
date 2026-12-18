@@ -43,7 +43,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 from textos_v03 import TEXTOS, TEXTOS_BOATOS  # noqa: E402
 
-VERSAO = "1.1.0"
+VERSAO = "1.1.1"
 ARTE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "arte"))
 MOD_ID = "imperial-exchange"
 MOD_ID_PT = "imperial-exchange-ptbr"
@@ -233,9 +233,13 @@ NUMEROS = {
     "artesaos_para_liberar": 1,
     "engenheiros_para_liberar": 1,
     "investidores_para_liberar": 1,
-    # obra da melhoria: (insumos por ciclo, CycleTime s, MicrophaseCount, (mão de obra, qtd)); None = 5 min sem material
-    "obra_1_2": ([(VIGAS, 3), (JANELAS, 2)], 60, 10, (MO_ARTESAOS, 200)),
-    "obra_2_3": ([(CONCRETO, 3), (JANELAS, 3)], 60, 10, (MO_ENGENHEIROS, 200)),
+    # obra da melhoria: (insumos por ciclo, CycleTime s, MicrophaseCount, (mão de obra, qtd)); None = 5 min sem material.
+    # 1.1.1: sem obra, como na versão rápida (a testada). No jogo base, nenhuma fase de monumento tem obra e eventos
+    # juntos; com a obra pausada (falta material ou mão de obra), a preparação das ofertas parava e as mercadorias
+    # não saíam do armazém (relato de jogador no mod.io). A fase seguinte continua travada até a era certa.
+    # A obra antiga era: 1→2 vigas 3 e janelas 2 por ciclo, 200 Artesãos; 2→3 concreto 3 e janelas 3, 200 Engenheiros.
+    "obra_1_2": None,
+    "obra_2_3": None,
     "efeito_ms": 600000,               # efeito leve: até 10 minutos (D11)
     "efeito_produtividade": 5,         # % na indústria do setor durante a Euforia
     "efeito_satisfacao": -5,           # satisfação dos Investidores durante o Pânico
