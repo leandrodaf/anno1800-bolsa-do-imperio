@@ -10,7 +10,7 @@ Automático, pelo GitHub Action (ver README da raiz, "Releasing a new version"):
 tag `vX.Y.Z` → build → release do GitHub → envio do zip ao mod.io como arquivo ativo.
 
 ## Uma vez só: o token do mod.io
-1. Em https://mod.io/me/access, crie um token OAuth 2 com escopo read+write.
+1. Em https://mod.io/me/access → aba **Personal access tokens**: aceite os API Access Terms ("View & Accept"), dê um nome (por exemplo `GitHub Actions`), escolha **Anno 1800** e clique em **Generate token**. Copie o token: ele só aparece uma vez.
 2. Salve no GitHub (o comando pede o valor sem mostrar):
 
 ```bash
@@ -22,6 +22,8 @@ gh secret set MODIO_TOKEN --env mod.io --repo leandrodaf/anno1800-bolsa-do-imper
 ```bash
 gh workflow run build.yml -f tag=v1.0.0 --repo leandrodaf/anno1800-bolsa-do-imperio
 ```
+
+O token expira (o mod.io fala em 1 ano). Quando o envio falhar com 401, gere outro e rode o passo 2 de novo.
 
 ## Material da página
 | Campo | Arquivo |

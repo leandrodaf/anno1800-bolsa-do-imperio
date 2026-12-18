@@ -50,7 +50,7 @@ To send an existing release again (for example, if mod.io was down), run the Bui
 gh workflow run build.yml -f tag=v1.0.0 --repo leandrodaf/anno1800-bolsa-do-imperio
 ```
 
-The mod.io upload uses the `MODIO_TOKEN` secret of the `mod.io` environment, which only `v*` tags and manual runs on `main` can read. Create the token at https://mod.io/me/access (read+write) and save it with / O envio usa o segredo `MODIO_TOKEN` do environment `mod.io`, que só tags `v*` e execuções manuais na `main` leem. Crie o token e salve com:
+The mod.io upload uses the `MODIO_TOKEN` secret of the `mod.io` environment, which only `v*` tags and manual runs on `main` can read. Create a personal access token for Anno 1800 at https://mod.io/me/access (tab Personal access tokens; it expires, renew it when uploads fail with 401) and save it with / O envio usa o segredo `MODIO_TOKEN` do environment `mod.io`, que só tags `v*` e execuções manuais na `main` leem. Crie o token e salve com:
 
 ```bash
 gh secret set MODIO_TOKEN --env mod.io --repo leandrodaf/anno1800-bolsa-do-imperio
