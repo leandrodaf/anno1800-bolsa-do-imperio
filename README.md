@@ -6,7 +6,7 @@ A stock exchange for Anno 1800. It grows from scaffolding to a golden-domed Trad
 
 *Uma bolsa de valores para o Anno 1800. Ela cresce dos andaimes até o Pregão de cúpula dourada. Você lê as previsões, investe em ferrovias, minas e plantações, aproveita as Euforias, sobrevive aos Pânicos e ganha seis especialistas novos. Para um jogador, sem DLC.*
 
-- **Version / Versão:** 1.0.0 · [Releases](https://github.com/leandrodaf/anno1800-bolsa-do-imperio/releases) · [mod.io](https://mod.io/g/anno-1800/m/imperial-exchange)
+- **Version / Versão:** 1.1.0 · [Releases](https://github.com/leandrodaf/anno1800-bolsa-do-imperio/releases) · [mod.io](https://mod.io/g/anno-1800/m/imperial-exchange)
 - **Author / Autor:** leandrodaf
 - **Credits and rights / Créditos e direitos:** [CREDITOS.md](CREDITOS.md)
 - **Mod page text / Texto da página do mod:** [mod/publicacao/pagina_modio.md](mod/publicacao/pagina_modio.md)

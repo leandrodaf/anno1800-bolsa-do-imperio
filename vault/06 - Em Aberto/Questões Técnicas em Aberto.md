@@ -244,7 +244,7 @@ Testado em 17/12/2026 com a versão rápida, na partida de teste "Sonda Bolsa 6"
 - **Ações do gatilho principal de um gatilho com subgatilho não rodaram de forma confiável.** O detector de fechamento ligava uma marca de "oferta em andamento" no gatilho principal e a desligava no subgatilho. Com avisos de depuração, a detecção não avisou nenhuma vez, enquanto o subgatilho (fechamento e pagamento) e o rearme avisaram. A marca não ligou na detecção; numa sessão anterior, ficou ligada sem explicação. Um contador somado no gatilho principal e subtraído no subgatilho mostrou valores sem sentido. Saída: o "capital aplicado" saiu do tooltip, e toda ação fica no subgatilho. O pagamento nunca dependeu do gatilho principal.
 
 **Não verificado**
-- **Efeito leve (D11):** a ilha de teste não tem Trabalhadores nem Investidores. Uma serraria posta como alvo de teste na versão rápida ficou sem mão de obra, e a produtividade mostra só "Sem produção". Testar numa partida com indústria pesada ou com Investidores.
+- **Efeito leve (D11):** a ilha de teste não tem Trabalhadores nem Investidores. Uma serraria posta como alvo de teste na versão rápida ficou sem mão de obra, e a produtividade mostra só "Sem produção". Testar numa partida com indústria pesada ou com Investidores. ✅ **Verificado em 18/12/2026** no modo criativo, que produz sem mão de obra: +5% na Euforia e −5 de felicidade no Pânico → [[Plano da v1.1#Efeito leve (D11): verificado em 18/12/2026]].
 - **Versão normal:** liberação por população e usina, obras com materiais e mão de obra.
 - Na versão rápida, os textos de fechamento citam os valores da versão normal ("20.000 moedas extras pagas", enquanto o pagamento foi de 600). É esperado.
 
@@ -266,7 +266,7 @@ Testado em 17/12/2026 com a versão rápida, na partida "Sonda Bolsa 6", que vin
 - Uma oferta com **uma faixa de prêmio só** conclui sem mostrar recompensa, e o prédio fica preso nela. O Tesouro passou a usar o mesmo prêmio nas quatro faixas. Depois da correção, o jogo pagou o prêmio novo e também o da oferta travada (efeito só desse save).
 - A versão rápida passou a usar valores pequenos (aportes de 5.000, 10.000 e 15.000), porque a partida de teste não tem dinheiro.
 
-**Não verificado:** o efeito leve (a ilha de teste não tem as indústrias dos setores) e a versão normal.
+**Não verificado:** o efeito leve (a ilha de teste não tem as indústrias dos setores) e a versão normal. (O efeito leve foi verificado na v1.1.)
 
 **Observado:** as notificações da v0.2 guardadas no save aparecem em branco na lista, porque os textos mudaram de GUID. As novas aparecem com texto.
 

@@ -18,7 +18,7 @@ A cada mudança do [[Ciclo de Mercado]], o jogo sorteia a **próxima fase real**
 ## Precisão por era
 | Era | Precisão | O que é revelado | Pode abrir oferta? |
 |---|---|---|---|
-| [[Era 1 - Boatos\|1 Boatos]] | 55% | Só o "clima" (bom ou ruim) | Não: ainda não há Bolsa |
+| [[Era 1 - Boatos\|1 Boatos]] | 55% | O setor da primeira Euforia (D38) | Não: ainda não há Bolsa |
 | [[Era 2 - Boletim Comercial\|2 Boletim]] | 65% | Tipo de fase + setor | Sim, aporte pequeno |
 | [[Era 3 - Telégrafo\|3 Telégrafo]] | 85% | Tipo, setor e duração aproximada | Sim, até aporte médio |
 | [[Era 4 - Pregão\|4 Pregão]] | 95% | Tudo, com contagem | Sim, até aporte grande |
@@ -81,7 +81,7 @@ A **média** é igual; o que muda é a **variância** e o tamanho do aporte.
 - XML não faz conta: cada célula vira um valor fixo por tamanho de aporte, gerado por script. → [[Ofertas da Bolsa]]
 
 ## Como a previsão "erra"
-- Na Era 1, erro = clima oposto.
+- Na Era 1, erro = a primeira Euforia sai noutro setor (D38).
 - Na Era 2, erro = fase diferente da anunciada.
 - Na Era 3+, erro = fase certa com setor errado ou duração diferente. Errar "pouco" é mais crível.
 

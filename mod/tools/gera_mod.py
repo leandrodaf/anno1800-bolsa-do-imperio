@@ -41,9 +41,9 @@ import xml.dom.minidom
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-from textos_v03 import TEXTOS  # noqa: E402
+from textos_v03 import TEXTOS, TEXTOS_BOATOS  # noqa: E402
 
-VERSAO = "1.0.0"
+VERSAO = "1.1.0"
 ARTE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "arte"))
 MOD_ID = "imperial-exchange"
 MOD_ID_PT = "imperial-exchange-ptbr"
@@ -70,6 +70,7 @@ def G(n):
 #   · 1183–1188 gatilhos de entrega · 1189–1194 avisos de chegada (v1.0; 1170–1176 ficaram vagos)
 #   1000–1099 v0.3: categorias, ofertas, prêmios do Tesouro, marcas e contadores, buffs e jornal novos
 #   1200–1399 v0.3: gatilhos do ciclo, da previsão e do fechamento · 2000–2999 textos soltos
+#   v1.1 (Boatos da Era 1): 1009–1014 textos · 1170–1175 marcas e artigos · 1195–1198 marcas · 1359–1366 gatilhos
 # Aposentados (estado de versões anteriores num save; não reusar): 40–54, 58–59, 61–76, 122–125, 130–147, 200–499,
 # 1260–1358 (pagamentos da v0.3 e do primeiro teste da v1.0: o save guarda o gatilho antigo com o GUID).
 SETORES = ("fer", "min", "pla")                # setores do ciclo, na ordem do código de fase
@@ -121,6 +122,17 @@ PREV_SETOR = {s: G(1079 + i) for i, s in enumerate(SETORES)}  # setor anunciado 
 PEDE_SORTEIO, PEDE_PREV_SETOR, PEDE_EUF_S, PEDE_PAN_S = G(1082), G(1083), G(1084), G(1085)
 C_MIN, C_FASE, C_INICIO = G(1095), G(1096), G(1097)          # minutos; código da fase (1–9); ciclo iniciado
 REC = {"farta": G(1101), "media": G(1102), "escassa": G(1103)}  # receita da partida (D14); a média é o padrão
+# v1.1: Boatos da Era 1 (D10, D38). Antes da Bolsa, um boato no jornal aponta um setor; a primeira Euforia
+# segue o último boato com a precisão da Era 1.
+BOATO = {s: G(1170 + i) for i, s in enumerate(SETORES)}        # último boato publicado (lido pelo jornal)
+ART_BOATO = {s: G(1173 + i) for i, s in enumerate(SETORES)}
+TXT_BOATO = {(s, p): G(1009 + 2 * i + j) for i, s in enumerate(SETORES) for j, p in enumerate(("manchete", "texto"))}
+BOATOS_ON, SEM_BOATO, PEDE_PRIMEIRO = G(1195), G(1196), G(1197)   # Era 1 ativa; nenhum boato ainda; pedido do 1º setor
+PEDE_BOATO = G(1198)
+T_BOATOS_LIGA, T_BOATO_RELOGIO, R_BOATO = G(1359), G(1360), G(1361)
+R_PRIMEIRO = {s: G(1362 + i) for i, s in enumerate(SETORES)}
+R_PRIMEIRO_SEM = G(1365)
+T_BOATO_PRIMEIRO = G(1366)
 
 # gatilhos
 T_INICIO = {2: G(1200), 3: G(1201), 4: G(1202)}  # começa o ciclo pela marca de era, uma vez só (C_INICIO)
@@ -136,6 +148,7 @@ T_REC_TESTE = G(1239)                          # só na versão rápida: avisa a
 TEXTO_TESTE = {G(1110 + i): {"en": f"Test build: game revenue setting is {en}.",   # ordem de RECEITAS
                               "pt": f"Versão de teste: a receita da partida é {pt}."}
                for i, (en, pt) in enumerate((("plenty", "farta"), ("medium", "média"), ("spare", "escassa")))}
+TEXTO_TESTE_BOATO = {s: G(1015 + i) for i, s in enumerate(SETORES)}   # só na versão rápida: avisa o boato sorteado
 TXT0, TXT_FIM = 2000, 3000                     # textos soltos
 
 # ---------------------------------------------------------------- jogo base
@@ -210,6 +223,12 @@ NUMEROS = {
     "dur_pan": (10, 15, 20),
     "chance_panico": 40,               # Euforia → Pânico; o resto volta à Calmaria
     "precisao_era": {2: 65, 3: 85, 4: 95},   # D9, D10
+    "boato_precisao": 55,              # D10: a primeira Euforia segue o último boato da Era 1
+    # D38: o primeiro boato sai 20 min depois do começo; os seguintes, a cada 100 min. O jornal da Era 1 sai a
+    # cada 30 a 90 min (NewspaperBalancing, EarlyGame): com 100 min, nunca sai mais de um boato por edição.
+    "boato_primeiro_s": 1200,
+    "boato_intervalo_s": 6000,
+    "boato_chance": 100,
     "custo_predio": [(MOEDAS, 30000), (MADEIRA, 30), (TIJOLOS, 40)],
     "artesaos_para_liberar": 1,
     "engenheiros_para_liberar": 1,
@@ -235,6 +254,7 @@ RAPIDO = {
     "libera2_s": 120, "libera3_s": 240,                 # fases 2 e 3 destravadas por tempo
     "efeito_ms": 120000,
     "dur_faixas": (35, 45),
+    "boato_primeiro_s": 30, "boato_intervalo_s": 300,   # jornal de teste a cada 2 a 2,5 min
     # só para ver o buff na partida de teste, que só tem Camponeses: madeireira e pesqueiro (Euforia), casa de camponês (Pânico)
     "alvos_teste": {"euf": (1010266, 1010278), "pan": (1010343,)},
 }
@@ -853,13 +873,15 @@ PRIORIDADE = ("<StartValue>600</StartValue><LossOnPublish>0</LossOnPublish><Reco
               "<GainByNotPublished>0</GainByNotPublished><Minimum>0</Minimum><Maximum>700</Maximum>")
 
 
-def artigo(guid, nome, chave, imagem):
+def artigo(guid, nome, chave, imagem, textos=None):
     """Artigo do jornal normal. Quem publica é o rastreador de marca do jogo (sonda C 0.5.0).
-    O efeito do mercado vem do buff (D11), não do artigo: o efeito de artigo dura a edição inteira."""
+    O efeito do mercado vem do buff (D11), não do artigo: o efeito de artigo dura a edição inteira.
+    textos: (manchete, texto) com GUID fixo, no lugar dos textos soltos da chave."""
+    manchete, texto = textos or (TX[chave + '.manchete'], TX[chave + '.texto'])
     return asset("NewspaperArticle", guid, nome, f"""
         <NewspaperArticle>
-          <Headline>{TX[chave + '.manchete']}</Headline>
-          <Subline>{TX[chave + '.texto']}</Subline>
+          <Headline>{manchete}</Headline>
+          <Subline>{texto}</Subline>
           <Image>{imagem}</Image>
           <Category>Progress</Category>
           <NewsPriority>{PRIORIDADE}</NewsPriority>
@@ -947,12 +969,12 @@ def ciclo(n, rv):
                 cond_contador(POP_ARTESAOS, "AtLeast", n["artesaos_para_liberar"], "PopulationByLevel"),
                 acoes(a_destrava(BOLSA1)))
     )
-    # início: o primeiro setor sai do zero (C_FASE 0 → 1, 2 ou 3)
-    primeiro = sorteio3([[a_soma(C_FASE, NUM_SETOR[s]), a_destrava(SETOR[s], PEDE_PREV_SETOR)] for s in SETORES])
+    # início: o primeiro setor sai do zero (C_FASE 0 → 1, 2 ou 3), pelo pedido que lê o boato da Era 1 (boatos())
     inicio = "".join(
         gatilho(T_INICIO[era], f"Imperial Exchange - cycle starts (era {era} mark, once)", cond_marcas(MARCA_ERA[era]),
                 depois=(cond_contador(C_INICIO, "AtMost", 0),
-                        acoes(a_soma(C_INICIO, 1), primeiro, *entra_calmaria(sorteia=False), a_registra(T_TIQUE))))
+                        acoes(a_soma(C_INICIO, 1), a_trava(BOATOS_ON), a_destrava(PEDE_PRIMEIRO),
+                              *entra_calmaria(sorteia=False), a_registra(T_TIQUE))))
         for era in (2, 3, 4))
     # troca de setor na entrada da Calmaria: lê o setor anterior
     sorteios = "".join(
@@ -986,6 +1008,46 @@ def ciclo(n, rv):
                   acoes(a_trava(F_PAN, *PAN.values()), a_buff(BUFF_PAN, ms, liga=False), a_soma(C_FASE, -6),
                         *entra_calmaria()), auto=False)
     )
+
+
+def boatos(n):
+    """Era 1 (D10, D38): sem Bolsa, de tempos em tempos um sorteio publica um boato no jornal apontando um setor
+    (o primeiro 20 min depois do começo, os outros a cada 100 min: um boato por edição, no máximo).
+    Só o último boato vale. Quando a Bolsa abre, o início do ciclo pede o primeiro setor: segue o boato com a
+    precisão da Era 1 (55%) e, no erro, um dos outros dois; sem boato, sorteio igual. Na Era 1 não há aviso,
+    efeito nem oferta: o jogo segue igual para quem ignora a Bolsa.
+
+    BOATOS_ON e SEM_BOATO ligam no começo de uma partida em que o ciclo ainda não começou (inclusive num save
+    da 1.0 sem Bolsa); o relógio dos boatos só é registrado aí. Exatamente uma entre SEM_BOATO e BOATO[*] fica
+    ligada até a Bolsa abrir: é o que garante a resposta ao pedido do primeiro setor."""
+    escolhe = lambda s: [a_soma(C_FASE, NUM_SETOR[s]), a_destrava(SETOR[s], PEDE_PREV_SETOR)]   # noqa: E731
+    publica = lambda s: ([a_trava(SEM_BOATO, *BOATO.values()), a_destrava(BOATO[s])]           # noqa: E731
+                         + ([a_aviso(TEXTO_TESTE_BOATO[s])] if n["rapido"] else []))
+    out = (gatilho(T_BOATOS_LIGA, "Imperial Exchange - era 1 rumours on (cycle not started)",
+                   cond_contador(C_INICIO, "AtMost", 0),
+                   acoes(a_destrava(BOATOS_ON, SEM_BOATO), a_registra(T_BOATO_PRIMEIRO)))
+           + gatilho(T_BOATO_PRIMEIRO, "Imperial Exchange - era 1 first rumour", cond_tempo(n["boato_primeiro_s"]),
+                     acoes(a_destrava(PEDE_BOATO), a_registra(T_BOATO_RELOGIO)), auto=False)
+           + gatilho(T_BOATO_RELOGIO, "Imperial Exchange - era 1 rumour clock", cond_tempo(n["boato_intervalo_s"]),
+                     acoes(a_destrava(PEDE_BOATO)), auto=False, repete=True)
+           + gatilho(R_BOATO, "Imperial Exchange - era 1 rumour draw", cond_marcas(PEDE_BOATO, BOATOS_ON),
+                     acoes(a_trava(PEDE_BOATO), a_sorteio(n["boato_chance"], [sorteio3([publica(s) for s in SETORES])],
+                                                          [a_trava(PEDE_BOATO)])), repete=True))
+    for s in SETORES:
+        o1, o2 = outros(s)
+        out += gatilho(R_PRIMEIRO[s], f"Imperial Exchange - first boom sector after the {CHAVE_SETOR[s]} rumour "
+                                      f"({n['boato_precisao']}%)",
+                       cond_marcas(PEDE_PRIMEIRO, BOATO[s]),
+                       acoes(a_trava(PEDE_PRIMEIRO, *BOATO.values()),
+                             a_sorteio(n["boato_precisao"], escolhe(s), [a_sorteio(50, escolhe(o1), escolhe(o2))])),
+                       repete=True)
+    out += gatilho(R_PRIMEIRO_SEM, "Imperial Exchange - first boom sector (no rumour)", cond_marcas(PEDE_PRIMEIRO, SEM_BOATO),
+                   acoes(a_trava(PEDE_PRIMEIRO, SEM_BOATO), sorteio3([escolhe(s) for s in SETORES])), repete=True)
+    return out
+
+
+def textos_boatos():
+    return {TXT_BOATO[(s, p)]: TEXTOS_BOATOS[f"boato.{CHAVE_SETOR[s]}.{p}"] for s in SETORES for p in ("manchete", "texto")}
 
 
 def previsao(n):
@@ -1215,6 +1277,7 @@ def monta(n, rv):
                      for k, g in TX.items())
     if n["rapido"]:
         textos += "".join(texto_asset(g, "Imperial Exchange - text (test) revenue setting") for g in TEXTO_TESTE)
+        textos += "".join(texto_asset(g, f"Imperial Exchange - text (test) rumour {s}") for s, g in TEXTO_TESTE_BOATO.items())
     nomes_marcas = [
         (F_CAL, "phase Calm"), (F_EUF, "phase Boom"), (F_PAN, "phase Panic"),
         (PREV_CAL, "forecast announced: Calm"), (PREV_PAN, "forecast announced: Panic"),
@@ -1228,6 +1291,9 @@ def monta(n, rv):
                          (OUTRO[s], f"boom or panic outside {c}"), (PREV_SETOR[s], f"forecast announced: boom in {c}")]
     nomes_marcas += [(g, f"{OFERTAS[st][2]} just closed") for st, g in FECHOU.items()]
     nomes_marcas += [(g, f"game revenue setting: {rec}") for rec, g in REC.items()]
+    nomes_marcas += [(BOATO[s], f"era 1 rumour: {CHAVE_SETOR[s]}") for s in SETORES]
+    nomes_marcas += [(BOATOS_ON, "era 1 rumours on"), (SEM_BOATO, "no era 1 rumour yet"),
+                     (PEDE_PRIMEIRO, "request: first boom sector"), (PEDE_BOATO, "request: era 1 rumour draw")]
     marcas = "".join(marca(g, f"Imperial Exchange - {nome}") for g, nome in nomes_marcas)
     ofertas = (setores() + "".join(oferta(n, s, t) for (s, t) in OFERTAS)
                + "".join(premio(g, v) for t in TAMANHOS for g, v in zip(PREMIOS[t], n["retornos"][t]))
@@ -1239,7 +1305,10 @@ def monta(n, rv):
         c = CHAVE_SETOR[s]
         jornal += (artigo(ART_EUF[s], f"Imperial Exchange - article: {c} boom", f"artigo.euforia.{c}", IMAGEM_EUF[s])
                    + artigo(ART_PAN[s], f"Imperial Exchange - article: {c} panic", f"artigo.panico.{c}", IMAGEM_PAN[s])
-                   + especial(ESP_PAN[s], f"Imperial Exchange - special edition: {c} panic", f"especial.panico.{c}"))
+                   + especial(ESP_PAN[s], f"Imperial Exchange - special edition: {c} panic", f"especial.panico.{c}")
+                   + artigo(ART_BOATO[s], f"Imperial Exchange - article: era 1 rumour ({c})", None, IMAGEM_EUF[s],
+                            textos=(TXT_BOATO[(s, "manchete")], TXT_BOATO[(s, "texto")])))
+    jornal += "".join(texto_asset(g, f"Imperial Exchange - text era 1 rumour {s} {p}") for (s, p), g in TXT_BOATO.items())
     menus = [MENU_FAZENDEIROS] if n["rapido"] else [MENU_ARTESAOS]
     menu_ops = "".join(
         f'\n  <ModOp Type="add" GUID="{m}" Path="/Values/ConstructionCategory/BuildingList">'
@@ -1248,6 +1317,7 @@ def monta(n, rv):
     rastreador = "".join(
         f"\n    <Item><UnlockAsset>{f}</UnlockAsset><Article>{a}</Article></Item>"
         for f, a in [(F_CAL, ART_CAL)] + [(EUF[s], ART_EUF[s]) for s in SETORES] + [(PAN[s], ART_PAN[s]) for s in SETORES]
+        + [(BOATO[s], ART_BOATO[s]) for s in SETORES]
     )
     contadores = "".join(contador(g, f"Imperial Exchange - {nome}") for g, nome in (
         (C_MIN, "minutes left in the market phase"), (C_FASE, "market phase and sector (1-9)"),
@@ -1260,7 +1330,7 @@ def monta(n, rv):
   </ModOp>
   <ModOp Type="addNextSibling" GUID="{CATEGORIA_FEIRA}">{ofertas}{marcas}{textos}{jornal}{mapas(n)}{buffs(n)}{rv.get('assets', '')}
   </ModOp>
-  <ModOp Type="addNextSibling" GUID="{GATILHO_VANILLA}">{ciclo(n, rv)}{previsao(n)}{fases_gatilhos(n)}{fechamento(n)}{rv.get('gatilhos', '')}
+  <ModOp Type="addNextSibling" GUID="{GATILHO_VANILLA}">{ciclo(n, rv)}{boatos(n)}{previsao(n)}{fases_gatilhos(n)}{fechamento(n)}{rv.get('gatilhos', '')}
   </ModOp>{menu_ops}
   <ModOp Type="add" GUID="{RASTREADOR_MARCA}" Path="/Values/UnlockNewsTracker/UnlockNews">{rastreador}
   </ModOp>{jornal_rapido(n)}
@@ -1317,7 +1387,10 @@ def main():
 
     rv = rivais_do_modulo(n)
     assets = monta(n, rv)
-    extras = {**rv.get("textos", {}), **textos_chegada(), **(TEXTO_TESTE if args.rapido else {})}
+    extras = {**rv.get("textos", {}), **textos_chegada(), **textos_boatos(), **(TEXTO_TESTE if args.rapido else {}),
+              **({g: {"en": f"Test build: era 1 rumour published ({CHAVE_SETOR[s]}).",
+                      "pt": f"Versão de teste: boato da Era 1 publicado ({CHAVE_SETOR[s]})."}
+                  for s, g in TEXTO_TESTE_BOATO.items()} if args.rapido else {})}
     grava(os.path.join(raiz, "data/config/export/main/asset/assets.xml"), assets)
     grava(os.path.join(raiz, "data/config/gui/texts_english.xml"), xml_textos_add(textos_por_guid(n, "en", extras)))
     grava(os.path.join(raiz, "data/infotips/export.bin.xml"), infotip(n))

@@ -27,6 +27,7 @@ Imperial Exchange adds a new layer of play on top of your economy: **one buildin
 ### 🔮 Forecasts that get better each era
 - The **Commercial Bulletin** names the next sector to boom and warns you when a Panic is likely.
 - The forecasts are right **65%** of the time at the Brokerage Office, **85%** at the Telegraph Room and **95%** at the Trading Floor.
+- **Before the exchange exists**, dockside **rumours** in the newspaper name a sector. When you open the Brokerage Office, the first Boom follows the latest rumour **55%** of the time.
 - Early on the information is poor and the bonuses are large. By the Trading Floor everyone knows the price and the margins are thin.
 
 ### 💼 Nine named ventures and Treasury Bonds
@@ -119,6 +120,7 @@ A Bolsa do Império acrescenta uma nova camada de jogo à sua economia: **um pr�
 ### 🔮 Previsões que melhoram a cada era
 - O **Boletim Comercial** anuncia o próximo setor em Euforia e avisa quando um Pânico é provável.
 - A previsão acerta **65%** das vezes no Escritório, **85%** na Sala do Telégrafo e **95%** no Pregão.
+- **Antes de existir a Bolsa**, **boatos** do cais no jornal apontam um setor. Quando você abre o Escritório, a primeira Euforia segue o último boato **55%** das vezes.
 - No começo a informação é ruim e o bônus é grande. No Pregão todo mundo sabe o preço e a margem é fina.
 
 ### 💼 Nove ofertas com nome e os Títulos do Tesouro

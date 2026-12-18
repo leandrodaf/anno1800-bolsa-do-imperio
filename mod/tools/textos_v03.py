@@ -845,3 +845,31 @@ TEXTOS = {
         "pt": 'Conhece cada lavoura pela cor das folhas. Os investidores chamam de sorte; ela chama de rotina.',
     },
 }
+
+# v1.1: Boatos da Era 1 (D10, D38). Ficam fora de TEXTOS para não mudar os GUIDs dos textos soltos.
+TEXTOS_BOATOS = {
+    'boato.ferrovias.manchete': {
+        "en": 'Dockside talk: rails are the next gold rush',
+        "pt": 'Conversa no cais: os trilhos são a próxima corrida do ouro',
+    },
+    'boato.ferrovias.texto': {
+        "en": 'Sailors fresh off the packet boat swear the railway companies will make the fortune of whoever buys in first. Whether it is true, nobody knows; the tavern keeper has already ordered a locomotive whistle.',
+        "pt": 'Marinheiros recém-chegados juram que as companhias de ferrovia vão fazer a fortuna de quem entrar primeiro. Se é verdade, ninguém sabe; o taberneiro já encomendou um apito de locomotiva.',
+    },
+    'boato.mineracao.manchete': {
+        "en": 'Rumour at the harbour: ore will be worth its weight in gold',
+        "pt": 'Boato no porto: o minério vai valer ouro',
+    },
+    'boato.mineracao.texto': {
+        "en": 'A passing captain assured everyone that mine owners will soon be swimming in money. The dockers laughed, but nobody has forgotten it.',
+        "pt": 'Um capitão de passagem garantiu que os donos de minas logo estarão nadando em dinheiro. Os estivadores riram, mas ninguém esqueceu.',
+    },
+    'boato.plantacoes.manchete': {
+        "en": 'Sailors swear coffee will be worth gold',
+        "pt": 'Marinheiros juram que o café vai valer ouro',
+    },
+    'boato.plantacoes.texto': {
+        "en": 'In the dockside taverns they talk of nothing else: the New World plantations will enrich whoever gets there first. Whether it is true, nobody knows.',
+        "pt": 'Nas tavernas do cais só se fala nisso: as plantações do Novo Mundo vão enriquecer quem chegar primeiro. Se é verdade, ninguém sabe.',
+    },
+}

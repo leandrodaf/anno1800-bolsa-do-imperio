@@ -11,6 +11,8 @@ tags: [conteúdo, jornal, texto]
 Rascunhos de texto no tom do jogo (a *Anno Chronicle*). O tom fica mais preciso a cada era.
 
 ## Era 1 — Boatos
+Na v1.1 (D38), um boato por setor: "Conversa no cais: os trilhos são a próxima corrida do ouro", "Boato no porto: o minério vai valer ouro" e "Marinheiros juram que o café vai valer ouro". Textos em `mod/tools/textos_v03.py` (`TEXTOS_BOATOS`).
+
 > **"Marinheiros juram que o café vai valer ouro"**
 > Nas tavernas do cais só se fala nisso. Se é verdade, ninguém sabe.
 
