@@ -77,13 +77,45 @@ jobs:
           name: imperial-exchange
           path: dist
 
-      - name: Criar a release
+      - name: Criar a release (ou atualizar o zip, se ela já existir)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           notas="mod/publicacao/notas/${GITHUB_REF_NAME}.md"
           [ -f "$notas" ] || notas=/dev/null
-          gh release create "$GITHUB_REF_NAME" dist/*.zip \
-            --title "Imperial Exchange ${GITHUB_REF_NAME}" \
-            --notes-file "$notas" \
-            --verify-tag
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/*.zip --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist/*.zip \
+              --title "Imperial Exchange ${GITHUB_REF_NAME}" \
+              --notes-file "$notas" \
+              --verify-tag
+          fi
+
+  # Envia o mesmo zip ao mod.io como a versão ativa do mod.
+  # Precisa do segredo MODIO_TOKEN (token OAuth 2 de escrita do dono do mod, criado em https://mod.io/me/access).
+  # Sem o segredo, o passo avisa e não falha. Se a versão já estiver no mod.io, não envia de novo.
+  modio:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-24.04
+    environment: mod.io
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-exchange
+          path: dist
+
+      - name: Enviar ao mod.io
+        env:
+          MODIO_TOKEN: ${{ secrets.MODIO_TOKEN }}
+        run: |
+          if [ -z "$MODIO_TOKEN" ]; then
+            echo "::warning::Sem o segredo MODIO_TOKEN: o zip não foi enviado ao mod.io."
+            exit 0
+          fi
+          python3 mod/tools/modio.py dist/*.zip \
+            --versao "${GITHUB_REF_NAME#v}" \
+            --changelog "mod/publicacao/notas/${GITHUB_REF_NAME}.md"

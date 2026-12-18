@@ -32,6 +32,24 @@ Needs Python 3.12 and Pillow (`pip install pillow`). The GitHub Action [build.ym
 
 Not versioned, because they are generated or raw: `mod/arte/dds/` (run `arte.py`), `mod/build/`, `mod/build-rapido/`, the release zip (`mod/dist/`) and the raw game screenshots behind the gallery (`mod/publicacao/capturas/`, needed only to re-run `vitrine.py`). / Não entram no git, por serem gerados ou brutos: as DDS (rode o `arte.py`), os builds, o zip e as capturas cruas da galeria (só necessárias para rodar o `vitrine.py` de novo).
 
+## Releasing a new version / Lançar uma versão nova
+
+1. Change `VERSAO` in `mod/tools/gera_mod.py` (for example `1.0.1`). / Mude `VERSAO` no gerador.
+2. Write the notes in `mod/publicacao/notas/v1.0.1.md`. They become the GitHub release text and the mod.io changelog. / Escreva as notas: viram o texto da release e o changelog do mod.io.
+3. Commit, then tag and push / Commit, tag e push:
+
+```bash
+git tag -a v1.0.1 -m "Imperial Exchange 1.0.1" && git push origin main v1.0.1
+```
+
+The [Build](.github/workflows/build.yml) action then builds the mod, checks that the tag matches `VERSAO`, creates the GitHub release and uploads the same zip to mod.io as the live file. / O Action gera o mod, confere a versão, cria a release e envia o mesmo zip ao mod.io como arquivo ativo.
+
+The mod.io upload uses the `MODIO_TOKEN` secret of the `mod.io` environment, which only `v*` tags can read. Create the token at https://mod.io/me/access (read+write) and save it with / O envio usa o segredo `MODIO_TOKEN` do environment `mod.io`, que só tags `v*` leem. Crie o token e salve com:
+
+```bash
+gh secret set MODIO_TOKEN --env mod.io --repo leandrodaf/anno1800-bolsa-do-imperio
+```
+
 ## Note / Aviso
 
 Anno 1800 is a trademark of Ubisoft. This is an unofficial fan project, not affiliated with or endorsed by Ubisoft or Blue Byte. The 3D model in `mod/arte/bourse/` belongs to **jje1000** and is here with his permission for this mod only. Read [CREDITOS.md](CREDITOS.md) before reusing anything.
