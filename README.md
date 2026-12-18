@@ -44,7 +44,13 @@ git tag -a v1.0.1 -m "Imperial Exchange 1.0.1" && git push origin main v1.0.1
 
 The [Build](.github/workflows/build.yml) action then builds the mod, checks that the tag matches `VERSAO`, creates the GitHub release and uploads the same zip to mod.io as the live file. / O Action gera o mod, confere a versão, cria a release e envia o mesmo zip ao mod.io como arquivo ativo.
 
-The mod.io upload uses the `MODIO_TOKEN` secret of the `mod.io` environment, which only `v*` tags can read. Create the token at https://mod.io/me/access (read+write) and save it with / O envio usa o segredo `MODIO_TOKEN` do environment `mod.io`, que só tags `v*` leem. Crie o token e salve com:
+To send an existing release again (for example, if mod.io was down), run the Build workflow by hand with the `tag` field. / Para reenviar uma release que já existe, rode o workflow Build à mão com o campo `tag`:
+
+```bash
+gh workflow run build.yml -f tag=v1.0.0 --repo leandrodaf/anno1800-bolsa-do-imperio
+```
+
+The mod.io upload uses the `MODIO_TOKEN` secret of the `mod.io` environment, which only `v*` tags and manual runs on `main` can read. Create the token at https://mod.io/me/access (read+write) and save it with / O envio usa o segredo `MODIO_TOKEN` do environment `mod.io`, que só tags `v*` e execuções manuais na `main` leem. Crie o token e salve com:
 
 ```bash
 gh secret set MODIO_TOKEN --env mod.io --repo leandrodaf/anno1800-bolsa-do-imperio

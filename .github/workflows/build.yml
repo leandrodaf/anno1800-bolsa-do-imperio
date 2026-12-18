@@ -18,6 +18,11 @@ on:
       - "mod/arte/**"
       - ".github/workflows/build.yml"
   workflow_dispatch:
+    inputs:
+      tag:
+        description: "Enviar ao mod.io o zip de uma release que já existe (por exemplo v1.0.0). Vazio: só gera o build."
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -92,21 +97,29 @@ jobs:
               --verify-tag
           fi
 
-  # Envia o mesmo zip ao mod.io como a versão ativa do mod.
-  # Precisa do segredo MODIO_TOKEN (token OAuth 2 de escrita do dono do mod, criado em https://mod.io/me/access).
-  # Sem o segredo, o passo avisa e não falha. Se a versão já estiver no mod.io, não envia de novo.
+  # Envia o zip da release do GitHub ao mod.io como a versão ativa do mod.
+  # Roda depois da release em cada tag v*, ou à mão (Run workflow com o campo tag) para uma release que já existe.
+  # Precisa do segredo MODIO_TOKEN do environment mod.io (token OAuth 2 de escrita do dono do mod, criado em
+  # https://mod.io/me/access). Sem o segredo, avisa e não falha. Se a versão já estiver no mod.io, não envia de novo.
   modio:
-    if: startsWith(github.ref, 'refs/tags/v')
-    needs: build
+    needs: release
+    if: >-
+      !cancelled() &&
+      ((startsWith(github.ref, 'refs/tags/v') && needs.release.result == 'success') ||
+       (github.event_name == 'workflow_dispatch' && inputs.tag != ''))
     runs-on: ubuntu-24.04
     environment: mod.io
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/download-artifact@v4
-        with:
-          name: imperial-exchange
-          path: dist
+      - name: Baixar o zip e as notas da release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          gh release download "$TAG" --pattern "*.zip" --dir dist
+          gh release view "$TAG" --json body --jq .body > notas.md
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
 
       - name: Enviar ao mod.io
         env:
@@ -116,6 +129,4 @@ jobs:
             echo "::warning::Sem o segredo MODIO_TOKEN: o zip não foi enviado ao mod.io."
             exit 0
           fi
-          python3 mod/tools/modio.py dist/*.zip \
-            --versao "${GITHUB_REF_NAME#v}" \
-            --changelog "mod/publicacao/notas/${GITHUB_REF_NAME}.md"
+          python3 mod/tools/modio.py dist/*.zip --versao "${TAG#v}" --changelog notas.md
