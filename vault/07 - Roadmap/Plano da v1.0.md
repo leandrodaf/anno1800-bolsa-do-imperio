@@ -98,7 +98,7 @@ Equipam no Sindicato e agem nos mesmos prédios do efeito leve da Euforia do set
 | A, B, C, G, H, I | prontos |
 | D | sem mudanças em assets do jogo base além do necessário |
 | E | carregada numa partida nova, sem erros |
-| F | build 1.0.0 validado; release v1.0.0 no GitHub; mod criado no mod.io (privado, galeria pronta); falta o arquivo, que sai pelo Action quando o token do mod.io estiver salvo (D37) |
+| F | **publicado** em 18/12/2026: mod.io público (6601332, arquivo 8627789) e release v1.0.0 no GitHub; versões novas saem sozinhas pelo Action (D37) |
 
 ## Publicação (D37, 18/12/2026)
 - **GitHub:** repositório público `leandrodaf/anno1800-bolsa-do-imperio`, com `CREDITOS.md` e README. Fora do git: builds, DDS, zip, capturas cruas e saves pessoais.

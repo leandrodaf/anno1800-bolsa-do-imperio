@@ -1,9 +1,10 @@
 # Publicação no mod.io
 
 ## Estado (18/12/2026)
-- Mod criado no mod.io: https://mod.io/g/anno-1800/m/imperial-exchange (id 6601332, jogo 4169), **privado**.
-- Perfil, capa, descrição, tags e galeria (10 imagens) já estão lá.
-- Release v1.0.0 no GitHub com o zip: https://github.com/leandrodaf/anno1800-bolsa-do-imperio/releases/tag/v1.0.0
+- **Publicado e público:** https://mod.io/g/anno-1800/m/imperial-exchange (id 6601332, jogo 4169).
+- Versão ativa 1.0.0 (arquivo 8627789, enviada pelo Action, verificação de vírus aprovada).
+- Release v1.0.0 no GitHub com o mesmo zip: https://github.com/leandrodaf/anno1800-bolsa-do-imperio/releases/tag/v1.0.0
+- Token do mod.io salvo no segredo `MODIO_TOKEN` (environment `mod.io`), restrito a este mod, válido até 18/12/2027.
 
 ## Como sai cada versão
 Automático, pelo GitHub Action (ver README da raiz, "Releasing a new version"):
